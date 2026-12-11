@@ -320707,7 +320707,7 @@
   "sources": {
     "legistar:pg": {
       "label": "Prince George's County, MD council (Legistar)",
-      "last_attempt": "2026-12-10T01:36",
+      "last_attempt": "2026-12-11T04:31",
       "status": "error",
       "last_success": "2026-12-06T02:29",
       "items": 49,
@@ -320715,14 +320715,14 @@
     },
     "manual": {
       "label": "Hand-entered items",
-      "last_attempt": "2026-12-10T01:36",
+      "last_attempt": "2026-12-11T04:31",
       "status": "ok",
-      "last_success": "2026-12-10T01:36",
+      "last_success": "2026-12-11T04:31",
       "items": 2
     },
     "legistar:md-annapolis-city": {
       "label": "Annapolis, MD council (Legistar)",
-      "last_attempt": "2026-12-10T01:36",
+      "last_attempt": "2026-12-11T04:31",
       "status": "error",
       "last_success": "2026-12-06T02:29",
       "items": 10,
@@ -320730,7 +320730,7 @@
     },
     "legistar:md-baltimore-city": {
       "label": "Baltimore, MD council (Legistar)",
-      "last_attempt": "2026-12-10T01:36",
+      "last_attempt": "2026-12-11T04:31",
       "status": "error",
       "last_success": "2026-12-06T02:29",
       "items": 42,
@@ -320738,7 +320738,7 @@
     },
     "legistar:md-rockville-city": {
       "label": "Rockville, MD council (Legistar)",
-      "last_attempt": "2026-12-10T01:36",
+      "last_attempt": "2026-12-11T04:31",
       "status": "error",
       "last_success": "2026-12-06T02:29",
       "items": 5,
@@ -320746,7 +320746,7 @@
     },
     "legistar:va-albemarle-county": {
       "label": "Albemarle County, VA council (Legistar)",
-      "last_attempt": "2026-12-10T01:36",
+      "last_attempt": "2026-12-11T04:31",
       "status": "error",
       "last_success": "2026-12-06T02:30",
       "items": 8,
@@ -320754,7 +320754,7 @@
     },
     "legistar:va-alexandria-city": {
       "label": "Alexandria, VA council (Legistar)",
-      "last_attempt": "2026-12-10T01:36",
+      "last_attempt": "2026-12-11T04:31",
       "status": "error",
       "last_success": "2026-12-06T02:30",
       "items": 55,
@@ -320762,7 +320762,7 @@
     },
     "legistar:va-hampton-city": {
       "label": "Hampton, VA council (Legistar)",
-      "last_attempt": "2026-12-10T01:36",
+      "last_attempt": "2026-12-11T04:31",
       "status": "error",
       "last_success": "2026-12-06T02:30",
       "items": 17,
@@ -320770,7 +320770,7 @@
     },
     "legistar:va-harrisonburg-city": {
       "label": "Harrisonburg, VA council (Legistar)",
-      "last_attempt": "2026-12-10T01:36",
+      "last_attempt": "2026-12-11T04:31",
       "status": "error",
       "last_success": "2026-12-06T02:30",
       "items": 4,
@@ -320778,7 +320778,7 @@
     },
     "legistar:va-norfolk-city": {
       "label": "Norfolk, VA council (Legistar)",
-      "last_attempt": "2026-12-10T01:36",
+      "last_attempt": "2026-12-11T04:31",
       "status": "error",
       "last_success": "2026-12-06T02:30",
       "items": 0,
@@ -320786,7 +320786,7 @@
     },
     "legistar:va-richmond-city": {
       "label": "Richmond, VA council (Legistar)",
-      "last_attempt": "2026-12-10T01:36",
+      "last_attempt": "2026-12-11T04:31",
       "status": "error",
       "last_success": "2026-12-06T02:30",
       "items": 43,
@@ -320794,7 +320794,7 @@
     },
     "legistar:va-vienna-city": {
       "label": "Vienna, VA council (Legistar)",
-      "last_attempt": "2026-12-10T01:36",
+      "last_attempt": "2026-12-11T04:31",
       "status": "error",
       "last_success": "2026-12-06T02:30",
       "items": 3,
@@ -320824,9 +320824,9 @@
     },
     "mocolims": {
       "label": "Montgomery County, MD council (county LIMS)",
-      "last_attempt": "2026-12-10T01:37",
+      "last_attempt": "2026-12-11T04:32",
       "status": "ok",
-      "last_success": "2026-12-10T01:37",
+      "last_success": "2026-12-11T04:32",
       "items": 10
     }
   },
@@ -321340,5 +321340,5 @@
     }
   ],
   "new_this_run": [],
-  "generated": "2026-12-10T01:37"
+  "generated": "2026-12-11T04:32"
 }
