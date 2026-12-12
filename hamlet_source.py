@@ -40,8 +40,10 @@ from datetime import date, timedelta
 import requests
 
 import store
+import talk
 from places import dashboard_places, local_key, local_name
-from pg_tracker import STRONG, WEAK, tag_topics
+from topics import SPOKEN, is_relevant, tag_topics
+from video import video_at
 
 BASE = os.environ.get("HAMLET_BASE", "https://api.myhamlet.com")
 KEY = os.environ.get("HAMLET_API_KEY")
@@ -121,9 +123,7 @@ def local_locations():
 
 
 def agenda_matches(text):
-    if any(re.search(p, text, re.I) for p in STRONG):
-        return True
-    return sum(1 for p in WEAK if re.search(p, text, re.I)) >= 2
+    return is_relevant(text)
 
 
 def flatten_agenda(items):
@@ -145,7 +145,7 @@ def agenda_hits(agenda):
 def excerpt(text):
     """A short passage around the first strong term, or None. Speech is long and
     loose, so the weak terms are not used on transcripts."""
-    found = [m.start() for m in (re.search(p, text, re.I) for p in STRONG) if m]
+    found = [m.start() for m in (re.search(p, text, re.I) for p in SPOKEN) if m]
     if not found:
         return None
     start = max(0, min(found) - EXCERPT_CHARS // 3)
@@ -175,18 +175,21 @@ def ai_moments(utterances):
     return moments
 
 
-def transcript_utterances(meeting_uuid):
+def transcript(meeting_uuid):
+    """(utterances, video link). The utterances stay in memory only."""
     info = optional("/v1/meetings/%s/transcript" % meeting_uuid)
     if not info:
-        return []
+        return [], None
     # A presigned storage link: it must not be sent the API key.
     body = request(info["download_url"]).content.decode("utf-8")
-    return [json.loads(line) for line in body.split("\n") if line.strip()]
+    return [json.loads(line) for line in body.split("\n") if line.strip()], info.get("video_source_url")
 
 
-def build_item(meeting, place, hits, moments):
+def build_item(meeting, place, hits, moments, video_url=None, agenda_url=None):
     d, body = meeting["date"], meeting.get("government_body_name") or "Public body"
     shown = moments[:MAX_MOMENTS]
+    for m in shown:
+        m["link"] = video_at(video_url, m["start"]) if video_url else None
     excerpts = [a["title"] for a in hits] + ["[%s] %s" % (m["at"], m["text"]) for m in shown]
     upcoming = d >= date.today().isoformat()
     return {
@@ -197,7 +200,7 @@ def build_item(meeting, place, hits, moments):
         "type": "Hearing or briefing",
         "number": None,
         "title": "%s: %s meeting" % (place["name"], body),
-        "summary": "AI came up in %d agenda item(s) and %d transcript passage(s)." % (len(hits), len(moments)),
+        "summary": "Our topics came up in %d agenda item(s) and %d transcript passage(s)." % (len(hits), len(moments)),
         "full_text": "\n".join(excerpts)[:6000],   # input for classify.py, short excerpts only
         "status": "Upcoming" if upcoming else "Held",
         "body": body,
@@ -205,16 +208,29 @@ def build_item(meeting, place, hits, moments):
         "agenda_ai": hits,
         "moments": shown,
         "engage": upcoming,
-        "url": None,                                # the API gives no public page for a meeting
+        "url": video_url or agenda_url,             # the API gives no public page for a meeting
+        "video_url": video_url,
+        "agenda_url": agenda_url,
         "topics": tag_topics(" ".join(excerpts)),
         "source": "Hamlet (myhamlet.com)",
     }
 
 
-def process(meeting, place):
-    hits = agenda_hits(optional("/v1/meetings/%s/agenda" % meeting["uuid"])) if meeting.get("has_agenda") else []
-    moments = ai_moments(transcript_utterances(meeting["uuid"])) if meeting.get("has_transcript") else []
-    return build_item(meeting, place, hits, moments) if hits or moments else None
+def process(meeting, place, client=None):
+    agenda = optional("/v1/meetings/%s/agenda" % meeting["uuid"]) if meeting.get("has_agenda") else None
+    hits = agenda_hits(agenda)
+    utterances, video_url = transcript(meeting["uuid"]) if meeting.get("has_transcript") else ([], None)
+    moments = ai_moments(utterances)
+    if not (hits or moments):
+        return None
+    item = build_item(meeting, place, hits, moments, video_url, (agenda or {}).get("source_url"))
+    if moments and client is not None:
+        try:                                     # read what was said while the transcript is in memory
+            item["remarks"] = talk.analyze(client, item, utterances)
+            item["talk_checked"] = True
+        except Exception as e:  # noqa: BLE001  the record is still worth keeping
+            print("  talk analysis skipped for %s: %s" % (meeting["uuid"], type(e).__name__), file=sys.stderr)
+    return item
 
 
 def coverage():
@@ -265,12 +281,13 @@ def run(args):
         print("%d Maryland and Virginia locations, %d meetings to read (dated %s or later)"
               % (len(places), len(meetings), floor), file=sys.stderr)
         deadline = time.monotonic() + args.max_minutes * 60 if args.max_minutes else None
+        client = talk.client_or_none()
         done = 0
         for m in meetings:
             if deadline and time.monotonic() > deadline:
                 break
             try:
-                item = process(m, places[m["location_uuid"]])
+                item = process(m, places[m["location_uuid"]], client)
                 if item:
                     found.append(item)
             except (requests.RequestException, ValueError) as e:

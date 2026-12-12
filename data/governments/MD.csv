@@ -1,0 +1,219 @@
+id,state,name,kind,county,census_id,nces_id,parent_id,population,population_year,expenditure,finance_year,website,dotgov
+md-allegany-county,MD,Allegany County,county,Allegany,166361,,,66848,2025,310475000,2022,http://gov.allconet.org/,
+md-anne-arundel-county,MD,Anne Arundel County,county,Anne Arundel,166362,,,603380,2025,3320259000,2022,http://www.aacounty.org,annearundel.gov
+md-baltimore-county,MD,Baltimore County,county,Baltimore,166363,,,847650,2025,4218609000,2022,http://www.baltimorecountymd.gov,
+md-calvert-county,MD,Calvert County,county,Calvert,105976,,,94484,2025,583532000,2022,http://www.co.cal.md.us/,calvertcountymd.gov
+md-caroline-county,MD,Caroline County,county,Caroline,204619,,,34116,2025,156843000,2022,http://www.carolinemd.org,
+md-carroll-county,MD,Carroll County,county,Carroll,105977,,,176677,2025,817065000,2022,http://www.ccgovernment.carr.org,
+md-cecil-county,MD,Cecil County,county,Cecil,193454,,,107131,2025,453875000,2022,http://www.ccgov.org/,cecilcountymd.gov
+md-charles-county,MD,Charles County,county,Charles,166364,,,176593,2025,1003614000,2022,http://www.charlescounty.org,charlescountymd.gov
+md-dorchester-county,MD,Dorchester County,county,Dorchester,208241,,,33628,2025,165150000,2022,http://www.docogonet.com/,
+md-frederick-county,MD,Frederick County,county,Frederick,183761,,,302883,2025,1411161000,2022,http://www.frederickcountymd.gov,cityoffrederickmd.gov
+md-garrett-county,MD,Garrett County,county,Garrett,183762,,,28370,2025,260548000,2022,http://www.garrettcounty.org,garrettcountymd.gov
+md-harford-county,MD,Harford County,county,Harford,166365,,,266446,2025,1234759000,2022,http://www.harfordcountymd.gov/,harfordcountymd.gov
+md-howard-county,MD,Howard County,county,Howard,166366,,,339183,2025,2586835000,2022,http://www.howardcountymd.gov,howardcountymaryland.gov
+md-kent-county,MD,Kent County,county,Kent,208242,,,19565,2025,134575000,2022,http://www.kentcounty.com,
+moco,MD,Montgomery County,county,Montgomery,190427,,,1074582,2025,8965612000,2022,http://www.montgomerycountymd.gov/,
+pg,MD,Prince George's County,county,Prince George's,166367,,,970374,2025,5074162000,2022,http://www.princegeorgescountymd.gov/,
+md-queen-annes-county,MD,Queen Anne's County,county,Queen Anne's,185797,,,54448,2025,380011000,2022,http://www.gac.org,
+md-somerset-county,MD,Somerset County,county,Somerset,166368,,,24973,2025,181366000,2022,http://www.somersetmd.us,townofsomersetmd.gov
+md-st-marys-county,MD,St. Mary's County,county,St. Mary's,208243,,,116692,2025,548389000,2022,http://www.stmarysmd.com,
+md-talbot-county,MD,Talbot County,county,Talbot,128026,,,38238,2025,156083000,2022,http://www.talbotcountymd.gov,talbotcountymd.gov
+md-washington-county,MD,Washington County,county,Washington,208244,,,157731,2025,653141000,2022,http://www.washco-md.net/,
+md-wicomico-county,MD,Wicomico County,county,Wicomico,166369,,,106899,2025,497708000,2022,http://www.wicomicocounty.org/,
+md-worcester-county,MD,Worcester County,county,Worcester,105992,,,54459,2025,296539000,2022,http://www.co.worcester/md.us,worcestermd.gov
+md-aberdeen-city,MD,Aberdeen,municipality,Harford,208249,,,18374,2025,26938000,2022,http://www.aberdeenmd.org,aberdeenmd.gov
+md-accident-city,MD,Accident,municipality,Garrett,193459,,,330,2025,793000,2022,http://www.accidentmd.org,
+md-annapolis-city,MD,Annapolis,municipality,Anne Arundel,128028,,,40634,2025,134569000,2022,http://www.annapolis.gov,annapolis.gov
+md-baltimore-city,MD,Baltimore,municipality,Baltimore City,208246,,,569997,2025,5058822000,2022,http://www.baltimorecity.gov,
+md-barclay-city,MD,Barclay,municipality,Queen Anne's,128049,,,187,2025,60000,2022,,
+md-barnesville-city,MD,Barnesville,municipality,Montgomery,166399,,,143,2025,80000,2022,http://www.barnesvillemd.org,
+md-barton-city,MD,Barton,municipality,Allegany,204620,,,454,2025,190000,2022,,
+md-bel-air-city,MD,Bel Air,municipality,Harford,185801,,,10507,2025,22629000,2022,http://www.belair.bel-air.md.us/,
+md-berlin-city,MD,Berlin,municipality,Worcester,184205,,,5335,2025,15088000,2022,http://www.berlinmd.gov,berlinmd.gov
+md-berwyn-heights-city,MD,Berwyn Heights,municipality,Prince George's,128045,,,3338,2025,3116000,2022,http://www.berwyn-heights.com,berwynheightsmd.gov
+md-betterton-city,MD,Betterton,municipality,Kent,166398,,,283,2025,1159000,2022,http://www.townofbetterton.com,
+md-bladensburg-city,MD,Bladensburg,municipality,Prince George's,106005,,,9671,2025,6717000,2022,http://www.bladensburg.com/,bladensburgmd.gov
+md-boonsboro-city,MD,Boonsboro,municipality,Washington,166426,,,3867,2025,4213000,2022,http://www.town.boonsboro.md.us,
+md-bowie-city,MD,Bowie,municipality,Prince George's,128046,,,58383,2025,64611000,2022,http://www.cityofbowie.org/,cityofbowiemd.gov
+md-brentwood-city,MD,Brentwood,municipality,Prince George's,166407,,,3828,2025,2342000,2022,http://www.townofbrentwoodmd.us,brentwoodmd.gov
+md-brookeville-city,MD,Brookeville,municipality,Montgomery,190429,,,157,2025,292000,2022,http://TOWNOFBROOKEVILLEMD.ORG,
+md-brookview-city,MD,Brookview,municipality,Dorchester,105998,,,46,2025,12000,2022,,
+md-brunswick-city,MD,Brunswick,municipality,Frederick,166389,,,9380,2025,18415000,2022,http://www.brunswickmd.gov,brunswickmd.gov
+md-burkittsville-city,MD,Burkittsville,municipality,Frederick,128036,,,145,2025,149000,2022,,burkittsville-md.gov
+md-cambridge-city,MD,Cambridge,municipality,Dorchester,166385,,,13457,2025,23566000,2022,http://www.ci.cambridge.md.us,
+md-capitol-heights-city,MD,Capitol Heights,municipality,Prince George's,166408,,,4044,2025,4213000,2022,http://www.capitolheightsmd.com,
+md-cecilton-city,MD,Cecilton,municipality,Cecil,166379,,,691,2025,1803000,2022,http://www.ceciltonmd.gov,ceciltonmd.gov
+md-centreville-city,MD,Centreville,municipality,Queen Anne's,166420,,,4782,2025,7795000,2022,http://www.townofcentreville.org,
+md-charlestown-city,MD,Charlestown,municipality,Cecil,128032,,,1553,2025,2012000,2022,http://www.charlestownmd.org,
+md-chesapeake-beach-city,MD,Chesapeake Beach,municipality,Calvert,105995,,,6466,2025,10936000,2022,http://CHESAPEAKE-BEACH.MD.US,chesapeakebeachmd.gov
+md-chesapeake-city-city,MD,Chesapeake City,municipality,Cecil,193457,,,749,2025,1920000,2022,http://www.chesapeake.city-md.gov,chesapeakecity-md.gov
+md-chestertown-city,MD,Chestertown,municipality,Kent,193460,,,5658,2025,7301000,2022,http://www.chestertown.com,chestertown.gov
+md-cheverly-city,MD,Cheverly,municipality,Prince George's,184206,,,6164,2025,7509000,2022,http://www.cheverly-md.gov,cheverly-md.gov
+md-chevy-chase-city,MD,Chevy Chase,municipality,Montgomery,193461,,,2804,2025,2984000,2022,http://www.townofchevychase.org/,chevychasevillagemd.gov
+md-chevy-chase-section-five-city,MD,Chevy Chase Section Five,municipality,Montgomery,166405,,,657,2025,693000,2022,https://www.chevychasesection5.org/,
+md-chevy-chase-section-three-city,MD,Chevy Chase Section Three,municipality,Montgomery,166406,,,773,2025,482000,2022,http://www.chevychasesection3.org,
+md-chevy-chase-view-city,MD,Chevy Chase View,municipality,Montgomery,106004,,,952,2025,703000,2022,http://www.chevychaseview.org/,chevychaseviewmd.gov
+md-chevy-chase-village-city,MD,Chevy Chase Village,municipality,Montgomery,106002,,,1978,2025,5109000,2022,http://www.chevychasevillagemd.gov,chevychasevillagemd.gov
+md-church-creek-city,MD,Church Creek,municipality,Dorchester,166386,,,104,2025,21000,2022,,
+md-church-hill-city,MD,Church Hill,municipality,Queen Anne's,166421,,,817,2025,511000,2022,http://www.churchhillmd.com,
+md-clear-spring-city,MD,Clear Spring,municipality,Washington,166427,,,378,2025,190000,2022,,
+md-college-park-city,MD,College Park,municipality,Prince George's,166409,,,35418,2025,24987000,2022,http://www.collegeparkmd.gov/,
+md-colmar-manor-city,MD,Colmar Manor,municipality,Prince George's,166410,,,1590,2025,1473000,2022,,
+md-cottage-city-city,MD,Cottage City,municipality,Prince George's,128047,,,1329,2025,1795000,2022,http://www.cottagecitymd.gov,cottagecitymd.gov
+md-crisfield-city,MD,Crisfield,municipality,Somerset,201893,,,2555,2025,6792000,2022,http://www.cityofcrisfield.com/,cityofcrisfield-md.gov
+md-cumberland-city,MD,Cumberland,municipality,Allegany,193455,,,18799,2025,44606000,2022,http://www.ci.cumberland.md.us,cumberlandmd.gov
+md-deer-park-city,MD,Deer Park,municipality,Garrett,166395,,,301,2025,754000,2022,,
+md-delmar-city,MD,Delmar,municipality,Wicomico,208254,,,4896,2025,2432000,2022,http://www.townofdelmar.us/,
+md-denton-city,MD,Denton,municipality,Caroline,184207,,,5075,2025,6336000,2022,http://www.dentonmaryland.com/,
+md-district-heights-city,MD,District Heights,municipality,Prince George's,166411,,,5938,2025,4939000,2022,http://www.districtheights.org/,
+md-eagle-harbor-city,MD,Eagle Harbor,municipality,Prince George's,166412,,,68,2025,104000,2022,http://www.townofeagleharborincmd.org,
+md-east-new-market-city,MD,East New Market,municipality,Dorchester,128035,,,416,2025,1027000,2022,http://www.eastnewmarket.us,
+md-easton-city,MD,Easton,municipality,Talbot,166423,,,17293,2025,81938000,2022,http://www.town-eastonmd.com/,eastonmd.gov
+md-edmonston-city,MD,Edmonston,municipality,Prince George's,204621,,,1621,2025,2276000,2022,http://www.edmonstonmd.gov,edmonstonmd.gov
+md-eldorado-city,MD,Eldorado,municipality,Dorchester,166387,,,46,2025,9000,2022,,
+md-elkton-city,MD,Elkton,municipality,Cecil,166380,,,16670,2025,24194000,2022,http://www.elkton.org/,
+md-emmitsburg-city,MD,Emmitsburg,municipality,Frederick,106000,,,2910,2025,4820000,2022,http://www.emmitsburgmd.gov,emmitsburgmd.gov
+md-fairmount-heights-city,MD,Fairmount Heights,municipality,Prince George's,106006,,,1528,2025,733000,2022,,fairmountheightsmd.gov
+md-federalsburg-city,MD,Federalsburg,municipality,Caroline,166373,,,2864,2025,4722000,2022,http://www.federalsburg.org,
+md-forest-heights-city,MD,Forest Heights,municipality,Prince George's,193462,,,2618,2025,3937000,2022,,forestheightsmd.gov
+md-frederick-city,MD,Frederick,municipality,Frederick,166390,,,92059,2025,139338000,2022,http://www.cityoffrederick.com/,cityoffrederickmd.gov
+md-friendsville-city,MD,Friendsville,municipality,Garrett,106001,,,426,2025,347000,2022,,friendsvillemd.gov
+md-frostburg-city,MD,Frostburg,municipality,Allegany,166370,,,6979,2025,11414000,2022,http://www.frostburgcity.com,
+md-fruitland-city,MD,Fruitland,municipality,Wicomico,106008,,,6007,2025,9755000,2022,http://www.cityoffruitland.com/,
+md-funkstown-city,MD,Funkstown,municipality,Washington,166428,,,863,2025,1271000,2022,,funkstownmd.gov
+md-gaithersburg-city,MD,Gaithersburg,municipality,Montgomery,166400,,,71113,2025,61971000,2022,http://www.gaithersburgmd.gov/,gaithersburgmd.gov
+md-galena-city,MD,Galena,municipality,Kent,201891,,,541,2025,1463000,2022,http://www.galenamd.com,
+md-galestown-city,MD,Galestown,municipality,Dorchester,166388,,,117,2025,41000,2022,,
+md-garrett-park-city,MD,Garrett Park,municipality,Montgomery,208251,,,959,2025,1633000,2022,http://www.garrettpark-md.gov,garrettparkmd.gov
+md-glen-echo-city,MD,Glen Echo,municipality,Montgomery,166401,,,277,2025,260000,2022,http://www.glenecho.org/,glenecho.gov
+md-glenarden-city,MD,Glenarden,municipality,Prince George's,166413,,,6422,2025,4094000,2022,http://www.cityofglenarden.org,
+md-goldsboro-city,MD,Goldsboro,municipality,Caroline,166374,,,215,2025,107000,2022,,
+md-grantsville-city,MD,Grantsville,municipality,Garrett,128039,,,954,2025,724000,2022,,
+md-greenbelt-city,MD,Greenbelt,municipality,Prince George's,184208,,,24948,2025,33056000,2022,https://www.greenbeltmd.gov/,greenbeltmd.gov
+md-greensboro-city,MD,Greensboro,municipality,Caroline,105996,,,1962,2025,2571000,2022,http://www.greensboromd.org,
+md-hagerstown-city,MD,Hagerstown,municipality,Washington,211246,,,44228,2025,103990000,2022,http://www.hagerstownmd.org/,
+md-hampstead-city,MD,Hampstead,municipality,Carroll,208247,,,6281,2025,4976000,2022,http://www.townofhampstead.us/,hampsteadmd.gov
+md-hancock-city,MD,Hancock,municipality,Washington,106007,,,1581,2025,2248000,2022,https://townofhancock.org/,
+md-havre-de-grace-city,MD,Havre de Grace,municipality,Harford,128040,,,15630,2025,30226000,2022,http://www.havredegracemd.com/,havredegracemd.gov
+md-hebron-city,MD,Hebron,municipality,Wicomico,166431,,,1119,2025,764000,2022,,
+md-henderson-city,MD,Henderson,municipality,Caroline,128030,,,161,2025,99000,2022,,
+md-highland-beach-city,MD,Highland Beach,municipality,Anne Arundel,166372,,,104,2025,210000,2022,http://www.highlandbeachmd.org,
+md-hillsboro-city,MD,Hillsboro,municipality,Caroline,166375,,,133,2025,46000,2022,,
+md-hurlock-city,MD,Hurlock,municipality,Dorchester,105999,,,2123,2025,4381000,2022,http://www.hurlockmd.gov,hurlock-md.gov
+md-hyattsville-city,MD,Hyattsville,municipality,Prince George's,184209,,,21158,2025,19258000,2022,http://www.hyattsville.org/,
+md-indian-head-city,MD,Indian Head,municipality,Charles,166383,,,4202,2025,5130000,2022,http://www.townofindianhead.org/,
+md-keedysville-city,MD,Keedysville,municipality,Washington,166429,,,1225,2025,513000,2022,http://www.keedysvillemd.com,
+md-kensington-city,MD,Kensington,municipality,Montgomery,208252,,,2652,2025,2513000,2022,http://www.tok.md.gov,
+md-kitzmiller-city,MD,Kitzmiller,municipality,Garrett,208248,,,292,2025,180000,2022,,
+md-landover-hills-city,MD,Landover Hills,municipality,Prince George's,166414,,,1811,2025,2308000,2022,http://www.lhills.sailorsite.net/,landoverhillsmd.gov
+md-laplata-city,MD,Laplata,municipality,Charles,128034,,,12137,2025,15531000,2022,http://www.townoflaplata.org/,
+md-laurel-city,MD,Laurel,municipality,Prince George's,190430,,,30254,2025,39763000,2022,http://www.laurel.md.us/,
+md-laytonsville-city,MD,Laytonsville,municipality,Montgomery,128042,,,611,2025,299000,2022,,laytonsvillemd.gov
+md-leonardtown-city,MD,Leonardtown,municipality,St. Mary's,212029,,,5033,2025,4895000,2022,http://www.leonardtown.somd.com,leonardtownmd.gov
+md-loch-lynn-heights-city,MD,Loch Lynn Heights,municipality,Garrett,166396,,,482,2025,628000,2022,,lochlynnhgts.gov
+md-lonaconing-city,MD,Lonaconing,municipality,Allegany,128027,,,978,2025,2098000,2022,,
+md-luke-city,MD,Luke,municipality,Allegany,105994,,,82,2025,510000,2022,,
+md-manchester-city,MD,Manchester,municipality,Carroll,201889,,,5426,2025,4068000,2022,http://www.manchestermd.org,manchestermd.gov
+md-mardela-springs-city,MD,Mardela Springs,municipality,Wicomico,106009,,,346,2025,99000,2022,,
+md-martins-additions-city,MD,Martin's Additions,municipality,Montgomery,208253,,,879,2025,721000,2022,http://www.martinsadditions.org,
+md-marydel-city,MD,Marydel,municipality,Caroline,166376,,,177,2025,28000,2022,,
+md-middletown-city,MD,Middletown,municipality,Frederick,166391,,,5056,2025,5004000,2022,http://www.middletown.md.us/,
+md-midland-city,MD,Midland,municipality,Allegany,166371,,,470,2025,162000,2022,,
+md-millington-city,MD,Millington,municipality,Kent,128041,,,544,2025,899000,2022,http://www.millingtonmd.us,
+md-morningside-city,MD,Morningside,municipality,Prince George's,166415,,,1232,2025,1576000,2022,,morningsidemd.gov
+md-mount-airy-city,MD,Mount Airy,municipality,Carroll,184210,,,9857,2025,11320000,2022,http://www.mountairymd.org/,mountairymd.gov
+md-mount-rainier-city,MD,Mount Rainier,municipality,Prince George's,193463,,,8307,2025,7392000,2022,http://www.mountrainiermd.org,
+md-mountain-lake-park-city,MD,Mountain Lake Park,municipality,Garrett,166397,,,2101,2025,1347000,2022,http://www.mtnlakepark.com,
+md-myersville-city,MD,Myersville,municipality,Frederick,128037,,,1885,2025,4170000,2022,http://myersvillemd.govoffice2.com/,
+md-new-carrollton-city,MD,New Carrollton,municipality,Prince George's,166419,,,13644,2025,10658000,2022,http://www.newcarrolltonmd.gov,newcarrolltonmd.gov
+md-new-market-city,MD,New Market,municipality,Frederick,201890,,,1609,2025,1682000,2022,,
+md-new-windsor-city,MD,New Windsor,municipality,Carroll,166377,,,1749,2025,2167000,2022,http://www.newwindsormd.org/,newwindsormd.gov
+md-north-beach-city,MD,North Beach,municipality,Calvert,128029,,,2179,2025,4175000,2022,http://www.northbeachmd.org,
+md-north-brentwood-city,MD,North Brentwood,municipality,Prince George's,166416,,,589,2025,594000,2022,http://www.northbrentwood.com,
+md-north-chevy-chase-city,MD,North Chevy Chase,municipality,Montgomery,128044,,,664,2025,403000,2022,http://www.northchevychase.org/,northchevychase.gov
+md-north-east-city,MD,North East,municipality,Cecil,185800,,,4237,2025,7471000,2022,http://WWW.NORTHEASTMD.ORG,
+md-oakland-city,MD,Oakland,municipality,Garrett,184211,,,1808,2025,4001000,2022,http://www.oaklandmd.com,
+md-ocean-city-city,MD,Ocean City,municipality,Worcester,208256,,,6840,2025,126823000,2022,http://www.oceancitymd.gov,oceancitymd.gov
+md-oxford-city,MD,Oxford,municipality,Talbot,166424,,,591,2025,2505000,2022,http://www.oxfordmd.net,oxfordmd.gov
+md-perryville-city,MD,Perryville,municipality,Cecil,128033,,,4592,2025,5174000,2022,http://www.perryvillemd.org/,
+md-pittsville-city,MD,Pittsville,municipality,Wicomico,208255,,,1659,2025,1717000,2022,,pittsvillemd.gov
+md-pocomoke-city-city,MD,Pocomoke City,municipality,Worcester,166434,,,4421,2025,9097000,2022,http://www.cityofpocomoke.com,pocomokemd.gov
+md-poolesville-city,MD,Poolesville,municipality,Montgomery,106003,,,5942,2025,5710000,2022,http://www.ci.poolesville.md.us/,poolesvillemd.gov
+md-port-deposit-city,MD,Port Deposit,municipality,Cecil,166381,,,633,2025,959000,2022,,
+md-port-tobacco-city,MD,Port Tobacco,municipality,Charles,166384,,,23,2025,42000,2022,,
+md-preston-city,MD,Preston,municipality,Caroline,193456,,,684,2025,1309000,2022,,
+md-princess-anne-city,MD,Princess Anne,municipality,Somerset,128050,,,3642,2025,3907000,2022,http://www.townofprincessanne.com/,townofprincessannemd.gov
+md-queen-anne-city,MD,Queen Anne,municipality,Talbot,204623,,,190,2025,55000,2022,,
+md-queenstown-city,MD,Queenstown,municipality,Queen Anne's,185802,,,711,2025,1955000,2022,http://www.queenstown-md.com,
+md-ridgely-city,MD,Ridgely,municipality,Caroline,128031,,,1630,2025,2646000,2022,http://www.ridgelymd.org,
+md-rising-sun-city,MD,Rising Sun,municipality,Cecil,166382,,,2761,2025,5440000,2022,http://www.risingsunmd.org,
+md-riverdale-park-city,MD,Riverdale Park,municipality,Prince George's,128048,,,7343,2025,8013000,2022,http://www.ci.riverdale-park.md.us/,riverdaleparkmd.gov
+md-rock-hall-city,MD,Rock Hall,municipality,Kent,208250,,,1208,2025,3136000,2022,http://www.rockhallmd.com,
+md-rockville-city,MD,Rockville,municipality,Montgomery,166402,,,67563,2025,118705000,2022,http://www.ci.rockville.md.us/,rockvillemd.gov
+md-rosemont-city,MD,Rosemont,municipality,Frederick,166392,,,258,2025,55000,2022,http://www.sites.google.com/site/rosemontmd/hom,
+md-salisbury-city,MD,Salisbury,municipality,Wicomico,166432,,,33845,2025,67219000,2022,http://www.ci.salisbury.md.us/,
+md-seat-pleasant-city,MD,Seat Pleasant,municipality,Prince George's,201892,,,4524,2025,7689000,2022,,seatpleasantmd.gov
+md-secretary-city,MD,Secretary,municipality,Dorchester,190428,,,473,2025,659000,2022,,
+md-sharpsburg-city,MD,Sharpsburg,municipality,Washington,128051,,,573,2025,518000,2022,http://www.sharpsburgmd.com,
+md-sharptown-city,MD,Sharptown,municipality,Wicomico,106010,,,692,2025,619000,2022,,sharptown.gov
+md-smithsburg-city,MD,Smithsburg,municipality,Washington,193464,,,3212,2025,3144000,2022,,
+md-snow-hill-city,MD,Snow Hill,municipality,Worcester,106011,,,2237,2025,5671000,2022,http://snowhillmd.com/,snowhillmd.gov
+md-somerset-city,MD,Somerset,municipality,Montgomery,128043,,,1151,2025,1693000,2022,http://www.townofsomerset.com/,townofsomersetmd.gov
+md-st-michaels-city,MD,St Michaels,municipality,Talbot,166425,,,1083,2025,4075000,2022,http://www.townofstmichaels.org,
+md-sudlersville-city,MD,Sudlersville,municipality,Queen Anne's,204622,,,515,2025,1205000,2022,http://www.townofsudlersville.org,
+md-sykesville-city,MD,Sykesville,municipality,Carroll,166378,,,4602,2025,3652000,2022,http://www.sykesville.net/,townofsykesville.gov
+md-takoma-park-city,MD,Takoma Park,municipality,Montgomery,166403,,,17260,2025,29186000,2022,http://www.takomaparkmd.gov,takomaparkmd.gov
+md-taneytown-city,MD,Taneytown,municipality,Carroll,211247,,,8259,2025,8775000,2022,http://www.taneytown.org/,taneytownmd.gov
+md-templeville-city,MD,Templeville,municipality,Queen Anne's,166422,,,117,2025,24000,2022,,
+md-thurmont-city,MD,Thurmont,municipality,Frederick,166393,,,6337,2025,12708000,2022,http://www.thurmont.com,
+md-trappe-city,MD,Trappe,municipality,Talbot,184213,,,1517,2025,1554000,2022,http://www.goeaston.net/~trappe/home.html,
+md-union-bridge-city,MD,Union Bridge,municipality,Carroll,184214,,,941,2025,1110000,2022,http://www.carr.org/~unionbr/,
+md-university-park-city,MD,University Park,municipality,Prince George's,166417,,,2440,2025,4704000,2022,http://www.upmd.org/,
+md-upper-marlboro-city,MD,Upper Marlboro,municipality,Prince George's,166418,,,708,2025,2407000,2022,http://www.uppermarlboromd.gov,uppermarlboromd.gov
+md-vienna-city,MD,Vienna,municipality,Dorchester,193458,,,279,2025,823000,2022,,
+md-walkersville-city,MD,Walkersville,municipality,Frederick,128038,,,6501,2025,4584000,2022,http://www.walkersvillemd.com,
+md-washington-grove-city,MD,Washington Grove,municipality,Montgomery,166404,,,495,2025,415000,2022,http://www.washingtongrovemd.org/,washingtongrovemd.gov
+md-westernport-city,MD,Westernport,municipality,Allegany,208245,,,1759,2025,3865000,2022,,
+md-westminster-city,MD,Westminster,municipality,Carroll,105997,,,20589,2025,32082000,2022,http://www.westgov.com/,westminstermd.gov
+md-willards-city,MD,Willards,municipality,Wicomico,166433,,,1018,2025,1050000,2022,,
+md-williamsport-city,MD,Williamsport,municipality,Washington,166430,,,2112,2025,4473000,2022,http://williamsportmd.gov/,
+md-woodsboro-city,MD,Woodsboro,municipality,Frederick,166394,,,1136,2025,1286000,2022,,
+md-allegany-county-public-schools,MD,Allegany County Public Schools,school district,Allegany County,160321,2400030,,,,170724000,2024,http://www.acpsmd.org,
+md-anne-arundel-county-public-schools,MD,Anne Arundel County Public Schools,school district,Anne Arundel County,213123,2400060,,,,1909883000,2024,http://www.aacps.org,
+md-baltimore-city-public-schools,MD,Baltimore City Public Schools,school district,,160328,2400090,,,,2041955000,2024,http://www.baltimorecityschools.org,
+md-baltimore-county-public-schools,MD,Baltimore County Public Schools,school district,Baltimore County,160322,2400120,,,,2524819000,2024,http://www.bcps.org,
+md-calvert-county-public-schools,MD,Calvert County Public Schools,school district,Calvert County,185794,2400150,,,,344730000,2024,http://www.calvertnet.k12.md.us,
+md-caroline-county-public-schools,MD,Caroline County Public Schools,school district,Caroline County,160323,2400180,,,,127227000,2024,http://www.carolineschools.org,
+md-carroll-county-public-schools,MD,Carroll County Public Schools,school district,Carroll County,105978,2400210,,,,496036000,2024,http://www.carrollk12.org,
+md-cecil-county-public-schools,MD,Cecil County Public Schools,school district,Cecil County,160324,2400240,,,,296405000,2024,http://www.ccps.org,
+md-charles-county-public-schools,MD,Charles County Public Schools,school district,Charles County,120667,2400270,,,,619142000,2024,http://www.ccboe.com,
+md-dorchester-county-public-schools,MD,Dorchester County Public Schools,school district,Dorchester County,120668,2400300,,,,128529000,2024,http://www.dcps.k12.md.us,
+md-frederick-county-public-schools,MD,Frederick County Public Schools,school district,Frederick County,105980,2400330,,,,922273000,2024,http://www.fcps.org,
+md-garrett-county-public-schools,MD,Garrett County Public Schools,school district,Garrett County,105981,2400360,,,,118665000,2024,http://www.garrettcountyschools.org,
+md-harford-county-public-schools,MD,Harford County Public Schools,school district,Harford County,212738,2400390,,,,797847000,2024,http://www.hcps.org,
+md-howard-county-public-schools,MD,Howard County Public Schools,school district,Howard County,212952,2400420,,,,1265910000,2024,http://www.hcpss.org,
+md-kent-county-public-schools,MD,Kent County Public Schools,school district,Kent County,203906,2400450,,,,97112000,2024,http://www.kent.k12.md.us,
+md-montgomery-county-public-schools,MD,Montgomery County Public Schools,school district,Montgomery County,189051,2400480,,,,3668608000,2024,http://www.montgomeryschoolsmd.org,
+md-prince-georges-county-public-schools,MD,Prince George's County Public Schools,school district,Prince George's County,189052,2400510,,,,3254246000,2024,http://www.pgcps.org,
+md-queen-annes-county-public-schools,MD,Queen Anne's County Public Schools,school district,Queen Anne's County,120682,2400540,,,,261364000,2024,http://www.qacps.org,
+md-somerset-county-public-schools,MD,Somerset County Public Schools,school district,Somerset County,105988,2400570,,,,83838000,2024,http://www.somerset.k12.md.us,
+md-st-marys-county-public-schools,MD,St. Mary's County Public Schools,school district,St. Mary's County,203907,2400600,,,,342706000,2024,http://www.smcps.org,
+md-talbot-county-public-schools,MD,Talbot County Public Schools,school district,Talbot County,189053,2400630,,,,87436000,2024,http://www.tcps.k12.md.us,
+md-washington-county-public-schools,MD,Washington County Public Schools,school district,Washington County,185798,2400660,,,,417921000,2024,http://wcpsmd.com,
+md-wicomico-county-public-schools,MD,Wicomico County Public Schools,school district,Wicomico County,120685,2400690,,,,349072000,2024,http://www.wcboe.org,
+md-worcester-county-public-schools,MD,Worcester County Public Schools,school district,Worcester County,105993,2400720,,,,171996000,2024,http://www.worcesterk12.org,
+md-baltimore-metropolitan-council,MD,Baltimore Metropolitan Council (incl. Baltimore Regional Transportation Board MPO),regional council,,,,,,,,,https://www.baltometro.org,
+mdva-metropolitan-washington-council-of-governments,MD,Metropolitan Washington Council of Governments (incl. TPB MPO),regional council,,,,,,,,,https://www.mwcog.org,
+md-mid-shore-regional-council,MD,Mid-Shore Regional Council,regional council,,,,,,,,,https://www.midshore.org,
+md-tri-county-council-for-southern-maryland,MD,Tri-County Council for Southern Maryland,regional council,,,,,,,,,https://www.tccsmd.org,
+md-tri-county-council-for-western-maryland,MD,Tri-County Council for Western Maryland,regional council,,,,,,,,,https://www.tccwmd.org,
+md-tri-county-council-for-the-lower-eastern-shore-of-maryland,MD,Tri-County Council for the Lower Eastern Shore of Maryland,regional council,,,,,,,,,https://tcclesmd.org,
+md-upper-shore-regional-council,MD,Upper Shore Regional Council,regional council,,,,,,,,,https://www.uppershoreregionalcouncil.org,
+md-baltimore-regional-transit-commission,MD,Baltimore Regional Transit Commission,transit authority,,,,,,,,,https://www.baltometro.org/transportation/about-brtc,
+md-regional-transportation-agency-of-central-maryland,MD,Regional Transportation Agency of Central Maryland (RTA),transit authority,,,,,,,,,https://www.rtamaryland.com,
+mdva-washington-metropolitan-area-transit-authority,MD,Washington Metropolitan Area Transit Authority (WMATA),transit authority,,,,,,,,,https://www.wmata.com,
+md-maryland-national-capital-park-and-planning-commission,MD,Maryland-National Capital Park and Planning Commission,other authority,,,,,,,,,https://www.mncppc.org,
+mdva-metropolitan-washington-airports-authority,MD,Metropolitan Washington Airports Authority,other authority,,,,,,,,,https://www.mwaa.com,
+md-wssc-water,MD,WSSC Water (Washington Suburban Sanitary Commission),other authority,,,,,,,,,https://www.wsscwater.com,
+mdva-washington-metropolitan-area-transit-commission,MD,Washington Metropolitan Area Transit Commission (WMATC),other authority,,,,,,,,,https://www.wmatc.gov,

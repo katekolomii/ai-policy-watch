@@ -1,0 +1,52 @@
+id,states,name,kind,website,note
+va-lenowisco-planning-district-commission,VA,LENOWISCO Planning District Commission (PDC 1),regional council,https://www.lenowisco.org,regional council (PDC)
+va-cumberland-plateau-planning-district-commission,VA,Cumberland Plateau Planning District Commission (PDC 2),regional council,https://www.cppdc.com,regional council (PDC)
+va-mount-rogers-regional-commission,VA,Mount Rogers Regional Commission (PDC 3),regional council,https://www.mrpdc.org,regional council (PDC)
+va-new-river-valley-regional-commission,VA,New River Valley Regional Commission (PDC 4),regional council,https://nrvrc.org,regional council (PDC)
+va-roanoke-valley-alleghany-regional-commission,VA,Roanoke Valley-Alleghany Regional Commission (PDC 5),regional council,https://rvarc.org,regional council (PDC)
+va-central-shenandoah-planning-district-commission,VA,Central Shenandoah Planning District Commission (PDC 6),regional council,http://www.cspdc.org,regional council (PDC)
+va-northern-shenandoah-valley-regional-commission,VA,Northern Shenandoah Valley Regional Commission (PDC 7),regional council,https://www.nsvregion.org,regional council (PDC)
+va-northern-virginia-regional-commission,VA,Northern Virginia Regional Commission (PDC 8),regional council,https://www.novaregion.org,regional council (PDC)
+va-rappahannock-rapidan-regional-commission,VA,Rappahannock-Rapidan Regional Commission (PDC 9),regional council,https://www.rrregion.org,regional council (PDC)
+va-thomas-jefferson-planning-district-commission,VA,Thomas Jefferson Planning District Commission (PDC 10),regional council,https://tjpdc.org,regional council (PDC)
+va-central-virginia-planning-district-commission,VA,Central Virginia Planning District Commission (PDC 11),regional council,https://www.cvpdc.org,regional council (PDC)
+va-west-piedmont-planning-district-commission,VA,West Piedmont Planning District Commission (PDC 12),regional council,https://www.wppdc.org,regional council (PDC)
+va-southside-planning-district-commission,VA,Southside Planning District Commission (PDC 13),regional council,https://www.southsidepdc.org,regional council (PDC)
+va-commonwealth-regional-council,VA,Commonwealth Regional Council (PDC 14),regional council,https://www.virginiasheartland.org,regional council (PDC)
+va-planrva-richmond-regional-pdc,VA,PlanRVA - Richmond Regional PDC (PDC 15),regional council,https://planrva.org,regional council (PDC)
+va-george-washington-regional-commission,VA,George Washington Regional Commission (PDC 16),regional council,https://www.gwregion.org,regional council (PDC)
+va-northern-neck-planning-district-commission,VA,Northern Neck Planning District Commission (PDC 17),regional council,https://www.nnpdc.org,regional council (PDC)
+va-middle-peninsula-planning-district-commission,VA,Middle Peninsula Planning District Commission (PDC 18),regional council,https://www.mppdc.com,regional council (PDC)
+va-crater-planning-district-commission,VA,Crater Planning District Commission (PDC 19),regional council,https://www.craterpdc.org,regional council (PDC)
+va-accomack-northampton-planning-district-commission,VA,Accomack-Northampton Planning District Commission (PDC 22),regional council,https://www.a-npdc.org,regional council (PDC)
+va-hampton-roads-planning-district-commission,VA,Hampton Roads Planning District Commission (PDC 23),regional council,https://www.hrpdcva.gov,regional council (PDC)
+va-hampton-roads-transportation-planning-organization,VA,Hampton Roads Transportation Planning Organization,regional council,https://www.hrtpo.org,MPO
+va-fredericksburg-area-metropolitan-planning-organization,VA,Fredericksburg Area Metropolitan Planning Organization,regional council,https://www.fampo.gwregion.org,MPO
+mdva-metropolitan-washington-council-of-governments,MD;VA,Metropolitan Washington Council of Governments (incl. TPB MPO),regional council,https://www.mwcog.org,regional council (COG/MPO)
+md-baltimore-metropolitan-council,MD,Baltimore Metropolitan Council (incl. Baltimore Regional Transportation Board MPO),regional council,https://www.baltometro.org,regional council (COG/MPO)
+md-baltimore-regional-transit-commission,MD,Baltimore Regional Transit Commission,transit authority,https://www.baltometro.org/transportation/about-brtc,transit advisory commission (staffed via BMC)
+md-tri-county-council-for-southern-maryland,MD,Tri-County Council for Southern Maryland,regional council,https://www.tccsmd.org,
+md-tri-county-council-for-western-maryland,MD,Tri-County Council for Western Maryland,regional council,https://www.tccwmd.org,
+md-tri-county-council-for-the-lower-eastern-shore-of-maryland,MD,Tri-County Council for the Lower Eastern Shore of Maryland,regional council,https://tcclesmd.org,
+md-upper-shore-regional-council,MD,Upper Shore Regional Council,regional council,https://www.uppershoreregionalcouncil.org,
+md-mid-shore-regional-council,MD,Mid-Shore Regional Council,regional council,https://www.midshore.org,
+md-maryland-national-capital-park-and-planning-commission,MD,Maryland-National Capital Park and Planning Commission,other authority,https://www.mncppc.org,bi-county planning/parks commission
+md-wssc-water,MD,WSSC Water (Washington Suburban Sanitary Commission),other authority,https://www.wsscwater.com,bi-county water/sewer commission
+mdva-washington-metropolitan-area-transit-authority,MD;VA,Washington Metropolitan Area Transit Authority (WMATA),transit authority,https://www.wmata.com,transit authority (interstate compact)
+mdva-washington-metropolitan-area-transit-commission,MD;VA,Washington Metropolitan Area Transit Commission (WMATC),other authority,https://www.wmatc.gov,interstate regulatory commission
+mdva-metropolitan-washington-airports-authority,MD;VA,Metropolitan Washington Airports Authority,other authority,https://www.mwaa.com,airport authority
+va-northern-virginia-transportation-commission,VA,Northern Virginia Transportation Commission (NVTC),transit authority,https://novatransit.org,transit commission
+va-potomac-and-rappahannock-transportation-commission,VA,Potomac and Rappahannock Transportation Commission (OmniRide),transit authority,https://omniride.com,transit commission
+va-virginia-railway-express,VA,Virginia Railway Express (VRE),transit authority,https://www.vre.org,commuter rail (NVTC/PRTC joint)
+va-northern-virginia-transportation-authority,VA,Northern Virginia Transportation Authority (NVTA),transit authority,https://thenovaauthority.org,transportation funding authority
+va-grtc-transit-system,VA,GRTC Transit System (Greater Richmond Transit Company),transit authority,https://ridegrtc.com,transit company (Richmond/Chesterfield/Henrico-owned)
+va-central-virginia-transportation-authority,VA,Central Virginia Transportation Authority (CVTA),transit authority,https://cvtava.org,transportation funding authority
+va-hampton-roads-transit,VA,Hampton Roads Transit (Transportation District Commission of Hampton Roads),transit authority,https://gohrt.com,transit district commission
+va-hampton-roads-transportation-accountability-commission,VA,Hampton Roads Transportation Accountability Commission (HRTAC),transit authority,https://www.hrtac.org,transportation funding commission
+va-williamsburg-area-transit-authority,VA,Williamsburg Area Transit Authority (WATA),transit authority,https://gowata.org,
+va-richmond-metropolitan-transportation-authority,VA,Richmond Metropolitan Transportation Authority (RMTA),transit authority,https://rmtaonline.org,toll road authority
+va-accomack-northampton-transportation-district-commission,VA,Accomack-Northampton Transportation District Commission (STAR Transit),transit authority,https://mystartransit.org,transit district commission
+va-greater-lynchburg-transit-company,VA,Greater Lynchburg Transit Company (GLTC),transit authority,https://www.gltconline.com,transit company
+va-valley-metro,VA,Valley Metro (Greater Roanoke Transit Company),transit authority,https://valleymetro.com,transit company
+va-dash,VA,DASH (Alexandria Transit Company),transit authority,https://www.dashbus.com,transit company (city-owned)
+md-regional-transportation-agency-of-central-maryland,MD,Regional Transportation Agency of Central Maryland (RTA),transit authority,https://www.rtamaryland.com,regional transit agency
