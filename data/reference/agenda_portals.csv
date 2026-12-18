@@ -1,0 +1,256 @@
+id,state,name,platform,tenant,url,enabled,note
+md-allegany-county-public-schools,MD,Allegany County Public Schools ,boarddocs,mabe/acpsmd,https://go.boarddocs.com/mabe/acpsmd/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-annapolis-city,MD,City of Annapolis,agendacenter,https://www.annapolis.gov,https://www.annapolis.gov/AgendaCenter,yes,68 agendas in the last 90 days
+md-annapolis-city,MD,City of Annapolis,granicus,annapolismd:1,https://annapolismd.granicus.com/ViewPublisher.php?view_id=1,yes,view 1; Legistar-backed
+md-annapolis-city,MD,City of Annapolis,legistar,annapolismd,https://annapolismd.legistar.com,check,Not tested: Legistar refused our test network. confirmed via legistar2.granicus.com/annapolismd
+md-anne-arundel-county-public-schools,MD,Board of Education of Anne Arundel County,boarddocs,mabe/aacps,https://go.boarddocs.com/mabe/aacps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-baltimore-city,MD,Baltimore City,granicus,baltimore:1,https://baltimore.granicus.com/ViewPublisher.php?view_id=1,no,"tenant exists, empty view (City Council uses Legistar 'baltimore' - unverified)"
+md-baltimore-city-public-schools,MD,Baltimore City Public Schools,boarddocs,mabe/bcpss,https://go.boarddocs.com/mabe/bcpss/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-baltimore-county,MD,Baltimore County,granicus,baltimorecountymd:1,https://baltimorecountymd.granicus.com/ViewPublisher.php?view_id=1,no,"tenant exists, test view only"
+md-baltimore-county-public-schools,MD,Baltimore County Public Schools,boarddocs,mabe/bcps,https://go.boarddocs.com/mabe/bcps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-bel-air-city,MD,Bel Air town,agendacenter,https://www.belairmd.org,https://www.belairmd.org/AgendaCenter,yes,27 agendas in the last 90 days
+md-bowie-city,MD,City of Bowie,civicclerk,bowiemd,https://bowiemd.portal.civicclerk.com,yes,"ACTIVE (Council, status reports, tentative agendas)"
+md-brentwood-city,MD,Town of Brentwood,civicclerk,brentwoodmd,https://brentwoodmd.portal.civicclerk.com,yes,ACTIVE
+md-calvert-county,MD,Calvert County Board of County Commissioners,agendacenter,https://www.calvertcountymd.gov,https://www.calvertcountymd.gov/AgendaCenter,yes,94 agendas in the last 90 days
+md-calvert-county,MD,Calvert County,granicus,calvertcounty:1,https://calvertcounty.granicus.com/ViewPublisher.php?view_id=1,yes,view 1; BOCC 2026-12-01; S3 PDFs
+md-caroline-county,MD,Caroline County,agendacenter,https://www.carolinecounty.org,https://www.carolinecounty.org/AgendaCenter,yes,32 agendas in the last 90 days
+md-cecil-county-public-schools,MD,Board of Education of Cecil County,boarddocs,mabe/cecil,https://go.boarddocs.com/mabe/cecil/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-centreville-city,MD,Centreville town,agendacenter,https://www.townofcentreville.org,https://www.townofcentreville.org/AgendaCenter,yes,12 agendas in the last 90 days
+md-charles-county,MD,Charles County,granicus,charlescountymd:1,https://charlescountymd.granicus.com/ViewPublisher.php?view_id=1,yes,view 1; Peak Agenda; upcoming to Jan 2027; S3 PDFs
+md-charles-county,MD,Charles County,primegov,charlescountymd,https://charlescountymd.primegov.com/public/portal,no,TEST meetings only (2025-2026) - possibly migrating from Granicus/Peak
+md-charles-county-public-schools,MD,Charles County Public Schools,boarddocs,mabe/ccpsmd,https://go.boarddocs.com/mabe/ccpsmd/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-chesapeake-beach-city,MD,Town of Chesapeake Beach,agendacenter,https://www.chesapeakebeachmd.gov,https://www.chesapeakebeachmd.gov/AgendaCenter,yes,19 agendas in the last 90 days
+md-cheverly-city,MD,Town of Cheverly,agendacenter,https://www.cheverly-md.gov,https://www.cheverly-md.gov/AgendaCenter,yes,12 agendas in the last 90 days
+md-cheverly-city,MD,Town of Cheverly,civicclerk,cheverlymd,https://cheverlymd.portal.civicclerk.com,yes,active through Nov 2026
+md-chevy-chase-city,MD,Town of Chevy Chase Village,agendacenter,https://www.chevychasevillagemd.gov,https://www.chevychasevillagemd.gov/AgendaCenter,yes,14 agendas in the last 90 days
+md-chevy-chase-view-city,MD,Town of Chevy Chase View,agendacenter,https://www.chevychaseviewmd.gov,https://www.chevychaseviewmd.gov/AgendaCenter,yes,4 agendas in the last 90 days
+md-college-park-city,MD,"City of College Park, Maryland",agendacenter,https://www.collegeparkmd.gov,https://www.collegeparkmd.gov/AgendaCenter,yes,53 agendas in the last 90 days
+md-cumberland-city,MD,City of Cumberland,civicclerk,cumberlandmd,https://cumberlandmd.portal.civicclerk.com,yes,ACTIVE (Mayor & Council)
+md-district-heights-city,MD,City of District Heights ,boarddocs,md/cdheights,https://go.boarddocs.com/md/cdheights/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-dorchester-county,MD,"Dorchester County, Maryland",agendacenter,https://www.dorchestermd.gov,https://www.dorchestermd.gov/AgendaCenter,yes,13 agendas in the last 90 days
+md-dorchester-county-public-schools,MD,Dorchester County Public Schools,boarddocs,mabe/dcps,https://go.boarddocs.com/mabe/dcps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-easton-city,MD,Town of Easton,civicclerk,eastonmd,https://eastonmd.portal.civicclerk.com,yes,ACTIVE (5 upcoming)
+md-elkton-city,MD,Elkton town,agendacenter,https://www.elkton.org,https://www.elkton.org/AgendaCenter,yes,17 agendas in the last 90 days
+md-fairmount-heights-city,MD,Town of Fairmount Heights,agendacenter,https://www.fairmountheightsmd.gov,https://www.fairmountheightsmd.gov/AgendaCenter,yes,19 agendas in the last 90 days
+md-forest-heights-city,MD,Town of Forest Heights ,boarddocs,md/tofhmd,https://go.boarddocs.com/md/tofhmd/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-frederick-county,MD,Frederick County Government,agendacenter,https://www.frederickcountymd.gov,https://www.frederickcountymd.gov/AgendaCenter,yes,74 agendas in the last 90 days
+md-frederick-county,MD,Frederick County,granicus,frederick:8,https://frederick.granicus.com/ViewPublisher.php?view_id=8,yes,view 8 (other boards) active; scan more views
+md-garrett-county-public-schools,MD,Garrett County Public Schools,boarddocs,mabe/garrett,https://go.boarddocs.com/mabe/garrett/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-greenbelt-city,MD,City of Greenbelt,civicclerk,greenbeltmd,https://greenbeltmd.portal.civicclerk.com,yes,ACTIVE City Council 12/14
+md-greenbelt-city,MD,City of Greenbelt,granicus,greenbeltmd:2,https://greenbeltmd.granicus.com/ViewPublisher.php?view_id=2,yes,views 2/5; newest Jun 2025 (Greenbelt now on CivicClerk)
+md-harford-county,MD,Harford County Government,agendacenter,https://www.harfordcountymd.gov,https://www.harfordcountymd.gov/AgendaCenter,yes,78 agendas in the last 90 days
+md-harford-county,MD,Harford County,granicus,harfordcountymd:1,https://harfordcountymd.granicus.com/ViewPublisher.php?view_id=1,no,only training content
+md-howard-county,MD,Howard County Council,granicus,howardcounty:2,https://howardcounty.granicus.com/ViewPublisher.php?view_id=2,yes,views 2/6; includes upcoming Board of Appeals 2026-12-17; DocumentViewer PDFs
+md-howard-county-public-schools,MD,Board of Education of Howard County ,boarddocs,mabe/hcpssmd,https://go.boarddocs.com/mabe/hcpssmd/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-hyattsville-city,MD,City of Hyattsville,civicclerk,hyattsvillemd,https://hyattsvillemd.portal.civicclerk.com,yes,ACTIVE (11 upcoming)
+md-kent-county,MD,Kent County,civicclerk,kentcountymd,https://kentcountymd.portal.civicclerk.com,yes,ACTIVE County Commissioners
+md-kent-county-public-schools,MD,Kent County Public Schools Board of Education,boarddocs,mabe/kcps,https://go.boarddocs.com/mabe/kcps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-laurel-city,MD,City of Laurel,civicclerk,laurelmd,https://laurelmd.portal.civicclerk.com,yes,ACTIVE
+md-leonardtown-city,MD,"Town of Leonardtown, Maryland",boarddocs,md/tolmd,https://go.boarddocs.com/md/tolmd/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-maryland-national-capital-park-and-planning-commission,MD,Maryland-National Capital Park and Planning Commission,granicus,mncppc:2,https://mncppc.granicus.com/ViewPublisher.php?view_id=2,yes,view 2; Montgomery Planning Board; agenda links go to montgomeryplanningboard.org
+md-montgomery-county-public-schools,MD,Montgomery County Board of Education ,boarddocs,mabe/mcpsmd,https://go.boarddocs.com/mabe/mcpsmd/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-mount-airy-city,MD,Town of Mount Airy,agendacenter,https://www.mountairymd.gov,https://www.mountairymd.gov/AgendaCenter,yes,16 agendas in the last 90 days
+md-mount-airy-city,MD,Mount Airy town,agendacenter,https://www.mountairy.org,https://www.mountairy.org/AgendaCenter,yes,16 agendas in the last 90 days
+md-mount-rainier-city,MD,Mount Rainier city,agendacenter,https://www.mountrainiermd.org,https://www.mountrainiermd.org/AgendaCenter,yes,21 agendas in the last 90 days
+md-new-carrollton-city,MD,City of New Carrollton,agendacenter,https://www.newcarrolltonmd.gov,https://www.newcarrolltonmd.gov/AgendaCenter,yes,1 agendas in the last 90 days
+md-new-carrollton-city,MD,City of New Carrollton,civicclerk,newcarrolltonmd,https://newcarrolltonmd.portal.civicclerk.com,yes,ACTIVE
+md-north-beach-city,MD,Town of North Beach,agendacenter,https://www.northbeachmd.gov,https://www.northbeachmd.gov/AgendaCenter,yes,8 agendas in the last 90 days
+md-north-beach-city,MD,Town of North Beach MD ,boarddocs,md/nbeach,https://go.boarddocs.com/md/nbeach/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-ocean-city-city,MD,Town of Ocean City,granicus,oceancitymd:1,https://oceancitymd.granicus.com/ViewPublisher.php?view_id=1,yes,view 1; Peak Agenda; P&Z 2026-12-15
+md-oxford-city,MD,Commissioners of Oxford,agendacenter,https://www.oxfordmd.gov,https://www.oxfordmd.gov/AgendaCenter,yes,20 agendas in the last 90 days
+md-perryville-city,MD,Town of Perryville MD ,boarddocs,md/pville,https://go.boarddocs.com/md/pville/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-poolesville-city,MD,Town of Poolesville,agendacenter,https://www.poolesvillemd.gov,https://www.poolesvillemd.gov/AgendaCenter,yes,15 agendas in the last 90 days
+md-prince-georges-county-public-schools,MD,Prince George's County Board of Education,boarddocs,mabe/pgcps,https://go.boarddocs.com/mabe/pgcps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-queen-annes-county,MD,Queen Anne's County Government,agendacenter,https://www.qac.org,https://www.qac.org/AgendaCenter,yes,52 agendas in the last 90 days
+md-queen-annes-county-public-schools,MD,Queen Anne's County Public Schools,boarddocs,mabe/qacps,https://go.boarddocs.com/mabe/qacps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-rockville-city,MD,City of Rockville,granicus,rockvillemd:2,https://rockvillemd.granicus.com/ViewPublisher.php?view_id=2,yes,view 2; PC 2026-12-09
+md-salisbury-city,MD,City of Salisbury,granicus,salisburymd:1,https://salisburymd.granicus.com/ViewPublisher.php?view_id=1,yes,view 1; Peak Agenda; Work Session 2026-12-14
+md-seat-pleasant-city,MD,City of Seat Pleasant,agendacenter,https://www.seatpleasantmd.gov,https://www.seatpleasantmd.gov/AgendaCenter,yes,11 agendas in the last 90 days
+md-seat-pleasant-city,MD,The City of Seat Pleasant,boarddocs,md/cospmd,https://go.boarddocs.com/md/cospmd/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-seat-pleasant-city,MD,City of Seat Pleasant,civicclerk,seatpleasantmd,https://seatpleasantmd.portal.civicclerk.com,no,stale (2023)
+md-snow-hill-city,MD,Snow Hill town,agendacenter,https://www.snowhillmd.gov,https://www.snowhillmd.gov/AgendaCenter,yes,17 agendas in the last 90 days
+md-st-marys-county,MD,"St. Mary's County, Maryland",boarddocs,md/stmarysco,https://go.boarddocs.com/md/stmarysco/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-st-marys-county-public-schools,MD,St. Mary's County Public Schools,boarddocs,mabe/smcps,https://go.boarddocs.com/mabe/smcps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-sykesville-city,MD,Town of Sykesville,agendacenter,https://www.townofsykesville.gov,https://www.townofsykesville.gov/AgendaCenter,yes,12 agendas in the last 90 days
+md-takoma-park-city,MD,City of Takoma Park,agendacenter,https://www.takomaparkmd.gov,https://www.takomaparkmd.gov/AgendaCenter,yes,23 agendas in the last 90 days
+md-takoma-park-city,MD,City of Takoma Park,granicus,takomapark:1,https://takomapark.granicus.com/ViewPublisher.php?view_id=1,no,video views; newest 2018 -> stale
+md-university-park-city,MD,University Park town,agendacenter,https://www.upmd.org,https://www.upmd.org/AgendaCenter,yes,27 agendas in the last 90 days
+md-walkersville-city,MD,Burgess & Commissioners of Walkersville,agendacenter,https://www.walkersvillemd.gov,https://www.walkersvillemd.gov/AgendaCenter,yes,13 agendas in the last 90 days
+md-washington-county-public-schools,MD,Washington County Public Schools - MD,boarddocs,mabe/wcps,https://go.boarddocs.com/mabe/wcps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-westminster-city,MD,City of Westminster,agendacenter,https://www.westminstermd.gov,https://www.westminstermd.gov/AgendaCenter,yes,27 agendas in the last 90 days
+md-wicomico-county,MD,Wicomico County,agendacenter,https://www.wicomicocounty.org,https://www.wicomicocounty.org/AgendaCenter,yes,36 agendas in the last 90 days
+md-wicomico-county-public-schools,MD,Wicomico County Board of Education,boarddocs,mabe/wcboe,https://go.boarddocs.com/mabe/wcboe/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+md-worcester-county-public-schools,MD,Worcester County Public Schools,boarddocs,mabe/worcester,https://go.boarddocs.com/mabe/worcester/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+moco,MD,Montgomery County,granicus,montgomerycountymd:5,https://montgomerycountymd.granicus.com/ViewPublisher.php?view_id=5,yes,"views 5 (Meeting View), 6 (Council VOD); GeneratedAgendaViewer"
+va-accomack-county-public-schools,VA,Accomack County Public Schools,boarddocs,vsba/accomack,https://go.boarddocs.com/vsba/accomack/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-albemarle-county,VA,Albemarle County,granicus,albemarle:1,https://albemarle.granicus.com/ViewPublisher.php?view_id=1,yes,view 1; Legistar-backed (albemarle.legistar1.com)
+va-albemarle-county,VA,Albemarle County,legistar,albemarle,https://albemarle.legistar.com,check,Not tested: Legistar refused our test network. host albemarle.legistar1.com (newer Legistar host)
+va-alexandria-city,VA,City of Alexandria,granicus,alexandria:29,https://alexandria.granicus.com/ViewPublisher.php?view_id=29,yes,view 29; agendas are Legistar PDFs (legistar client 'alexandria')
+va-alexandria-city,VA,City of Alexandria,legistar,alexandria,https://alexandria.legistar.com,no,Not tested: Legistar refused our test network. confirmed via Granicus redirect to legistar.granicus.com/alexandria; API untestable from this IP
+va-alexandria-city,VA,City of Alexandria,primegov,alexandriava,https://alexandriava.primegov.com/public/portal,no,tenant exists but empty
+va-alexandria-city-public-schools,VA,Alexandria City Public Schools ,boarddocs,va/acps,https://go.boarddocs.com/va/acps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-amelia-county-public-schools,VA,Amelia County Public Schools,boarddocs,vsba/amelia,https://go.boarddocs.com/vsba/amelia/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-appomattox-county-public-schools,VA,Appomattox County Public Schools,boarddocs,vsba/appomattox,https://go.boarddocs.com/vsba/appomattox/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-arlington-county-public-schools,VA,Arlington Public Schools,boarddocs,vsba/arlington,https://go.boarddocs.com/vsba/arlington/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-bath-county-public-schools,VA,Bath County Public Schools ,boarddocs,va/bath,https://go.boarddocs.com/va/bath/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-bedford-city,VA,Town of Bedford,agendacenter,https://www.bedfordva.gov,https://www.bedfordva.gov/AgendaCenter,yes,14 agendas in the last 90 days
+va-bedford-city,VA,Town of Bedford,civicclerk,bedfordva,https://bedfordva.portal.civicclerk.com,no,stale (last 2023)
+va-bedford-county-public-schools,VA,Bedford County Public Schools | 540.586.1045 ,boarddocs,vsba/bcsbva,https://go.boarddocs.com/vsba/bcsbva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-blacksburg-city,VA,Town of Blacksburg,granicus,blacksburg:2,https://blacksburg.granicus.com/ViewPublisher.php?view_id=2,yes,view 2; Town Council 2026-12-08; GeneratedAgendaViewer
+va-bland-county-public-schools,VA,Bland County Public Schools,boarddocs,vsba/bland,https://go.boarddocs.com/vsba/bland/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-botetourt-county,VA,Botetourt County,agendacenter,https://www.botetourtva.gov,https://www.botetourtva.gov/AgendaCenter,yes,32 agendas in the last 90 days
+va-botetourt-county-public-schools,VA,Botetourt County Public Schools,boarddocs,vsba/bcps,https://go.boarddocs.com/vsba/bcps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-brunswick-county-public-schools,VA,Brunswick County Public Schools,boarddocs,vsba/brunswick,https://go.boarddocs.com/vsba/brunswick/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-buchanan-city,VA,Town of Buchanan,agendacenter,https://www.buchanan-va.gov,https://www.buchanan-va.gov/AgendaCenter,yes,11 agendas in the last 90 days
+va-buchanan-county-public-schools,VA,Buchanan County Public Schools,boarddocs,vsba/buchanan,https://go.boarddocs.com/vsba/buchanan/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-campbell-county,VA,County of Campbell,agendacenter,https://www.campbellcountyva.gov,https://www.campbellcountyva.gov/AgendaCenter,yes,19 agendas in the last 90 days
+va-campbell-county-public-schools,VA,Campbell County Public Schools,boarddocs,vsba/campbell,https://go.boarddocs.com/vsba/campbell/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-caroline-county,VA,Caroline County,agendacenter,https://co.caroline.va.us,https://co.caroline.va.us/AgendaCenter,yes,14 agendas in the last 90 days
+va-caroline-county-public-schools,VA,Caroline County Public Schools VA ,boarddocs,va/caroline,https://go.boarddocs.com/va/caroline/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-charlottesville-city,VA,City of Charlottesville,civicclerk,charlottesvilleva,https://charlottesvilleva.portal.civicclerk.com,yes,"ACTIVE (7 upcoming): Council, PC, BAR, BZA, HRC, Police Civilian Oversight Board..."
+va-chesapeake-city,VA,Chesapeake city,agendacenter,https://www.cityofchesapeake.net,https://www.cityofchesapeake.net/AgendaCenter,yes,29 agendas in the last 90 days
+va-chesapeake-city,VA,City of Chesapeake,granicus,chesapeake:29,https://chesapeake.granicus.com/ViewPublisher.php?view_id=29,yes,"views 29 (City Council), 35 (Planning upcoming), 39 (School Board); DocumentViewer PDFs"
+va-chesapeake-city-public-schools,VA,Chesapeake Public Schools,boarddocs,vsba/cpsva,https://go.boarddocs.com/vsba/cpsva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-chesapeake-city-public-schools,VA,Chesapeake Public Schools,granicus,chesapeake:39,https://chesapeake.granicus.com/ViewPublisher.php?view_id=39,yes,view 39
+va-clarke-county-public-schools,VA,Clarke County Public Schools,boarddocs,vsba/clarkeva,https://go.boarddocs.com/vsba/clarkeva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-colonial-beach-city,VA,Town of Colonial Beach,agendacenter,https://www.colonialbeachva.gov,https://www.colonialbeachva.gov/AgendaCenter,yes,9 agendas in the last 90 days
+va-colonial-heights-city,VA,City of Colonial Heights,agendacenter,https://www.colonialheightsva.gov,https://www.colonialheightsva.gov/AgendaCenter,yes,16 agendas in the last 90 days
+va-craig-county,VA,The County of Craig,agendacenter,https://www.craigcountyva.gov,https://www.craigcountyva.gov/AgendaCenter,yes,3 agendas in the last 90 days
+va-craig-county-public-schools,VA,Craig County Public Schools ,boarddocs,va/craig,https://go.boarddocs.com/va/craig/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-crewe-city,VA,Crewe town,agendacenter,https://www.townofcrewe.com,https://www.townofcrewe.com/AgendaCenter,yes,3 agendas in the last 90 days
+va-culpeper-county,VA,Culpeper County,escribe,culpepercounty,https://pub-culpepercounty.escribemeetings.com,no,only 2 BOS meetings (to 2026-09-01) - possibly pilot or abandoned
+va-culpeper-county-public-schools,VA,Culpeper County Public Schools,boarddocs,vsba/culp,https://go.boarddocs.com/vsba/culp/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-cumberland-county,VA,Cumberland County,agendacenter,https://www.cumberlandcounty.virginia.gov,https://www.cumberlandcounty.virginia.gov/AgendaCenter,yes,13 agendas in the last 90 days
+va-cumberland-county-public-schools,VA,Cumberland County Public Schools,boarddocs,vsba/ccpsva,https://go.boarddocs.com/vsba/ccpsva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-danville-city,VA,City of Danville,civicclerk,danvilleva,https://danvilleva.portal.civicclerk.com,yes,ACTIVE (8 upcoming)
+va-danville-city-public-schools,VA,Danville Public Schools,boarddocs,vsba/dps,https://go.boarddocs.com/vsba/dps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-dayton-city,VA,Town of Dayton,agendacenter,https://www.daytonva.gov,https://www.daytonva.gov/AgendaCenter,yes,6 agendas in the last 90 days
+va-emporia-city,VA,Emporia city,agendacenter,https://www.ci.emporia.va.us,https://www.ci.emporia.va.us/AgendaCenter,yes,5 agendas in the last 90 days
+va-essex-county,VA,County of Essex,agendacenter,https://www.essexva.gov,https://www.essexva.gov/AgendaCenter,yes,2 agendas in the last 90 days
+va-essex-county,VA,"Essex County, Virginia",boarddocs,va/essexco,https://go.boarddocs.com/va/essexco/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-essex-county-public-schools,VA,Essex County Public Schools,boarddocs,vsba/essex,https://go.boarddocs.com/vsba/essex/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-fairfax-city,VA,City of Fairfax,granicus,fairfax:11,https://fairfax.granicus.com/ViewPublisher.php?view_id=11,yes,view 11 (Default View) has upcoming events + GeneratedAgendaViewer HTML agendas; clips indexed (meta_id/time)
+va-fairfax-county-public-schools,VA,Fairfax County School Board,boarddocs,vsba/fairfax,https://go.boarddocs.com/vsba/fairfax/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-falls-church-city,VA,City of Falls Church,agendacenter,https://www.fallschurchva.gov,https://www.fallschurchva.gov/AgendaCenter,yes,68 agendas in the last 90 days
+va-falls-church-city,VA,City of Falls Church,primegov,fallschurch,https://fallschurch.primegov.com/public/portal,no,TEST meetings only (Sep-Oct 2026) -> onboarding
+va-falls-church-city-public-schools,VA,Falls Church City School Board,boarddocs,vsba/fccpsva,https://go.boarddocs.com/vsba/fccpsva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-fauquier-county-public-schools,VA,Fauquier County Public Schools VA ,boarddocs,va/fcps,https://go.boarddocs.com/va/fcps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-floyd-county-public-schools,VA,Floyd County Public Schools,boarddocs,vsba/floyd,https://go.boarddocs.com/vsba/floyd/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-fluvanna-county-public-schools,VA,Fluvanna County Public Schools,boarddocs,vsba/fluco,https://go.boarddocs.com/vsba/fluco/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-franklin-city,VA,City of Franklin,agendacenter,https://www.franklinva.gov,https://www.franklinva.gov/AgendaCenter,yes,3 agendas in the last 90 days
+va-franklin-city,VA,City of Franklin,civicclerk,franklinva,https://franklinva.portal.civicclerk.com,yes,ACTIVE (2 upcoming) City Council 12/14
+va-franklin-city-public-schools,VA,Franklin City Public Schools,boarddocs,vsba/fcsva,https://go.boarddocs.com/vsba/fcsva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-franklin-county,VA,Franklin County VA,agendacenter,https://www.franklincountyva.gov,https://www.franklincountyva.gov/AgendaCenter,yes,17 agendas in the last 90 days
+va-frederick-county-public-schools,VA,Frederick County Public Schools ,boarddocs,va/fcpsva,https://go.boarddocs.com/va/fcpsva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-fredericksburg-city,VA,Fredericksburg city,agendacenter,https://www.fredericksburgva.gov,https://www.fredericksburgva.gov/AgendaCenter,yes,26 agendas in the last 90 days
+va-fredericksburg-city-public-schools,VA,Fredericksburg City Public Schools,boarddocs,vsba/frcps,https://go.boarddocs.com/vsba/frcps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-front-royal-city,VA,Front Royal town,agendacenter,https://www.frontroyalva.com,https://www.frontroyalva.com/AgendaCenter,yes,17 agendas in the last 90 days
+va-front-royal-city,VA,Town of Front Royal,civicclerk,frontroyalva,https://frontroyalva.portal.civicclerk.com,yes,ACTIVE (2 upcoming)
+va-giles-county-public-schools,VA,Giles County Public Schools ,boarddocs,va/giles,https://go.boarddocs.com/va/giles/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-gloucester-county,VA,Gloucester County,escribe,gloucesterva,https://pub-gloucesterva.escribemeetings.com,yes,"ACTIVE: Board of Supervisors, Planning Commission, Social Services, BBCA"
+va-grayson-county,VA,Grayson County,agendacenter,https://www.graysoncountyva.gov,https://www.graysoncountyva.gov/AgendaCenter,yes,10 agendas in the last 90 days
+va-halifax-county,VA,Halifax County,agendacenter,https://www.halifaxcountyva.gov,https://www.halifaxcountyva.gov/AgendaCenter,yes,30 agendas in the last 90 days
+va-halifax-county-public-schools,VA,Halifax County Public Schools ,boarddocs,va/halifax,https://go.boarddocs.com/va/halifax/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-hampton-city,VA,City of Hampton,granicus,hampton:2,https://hampton.granicus.com/ViewPublisher.php?view_id=2,yes,views 2 (City Council) and 8 (Planning Commission); Legistar-backed
+va-hampton-city,VA,City of Hampton,legistar,hampton,https://hampton.legistar.com,check,Not tested: Legistar refused our test network. confirmed via legistar.granicus.com/hampton
+va-hampton-city-public-schools,VA,Hampton City Schools,boarddocs,vsba/hampton,https://go.boarddocs.com/vsba/hampton/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-hanover-county,VA,Hanover County,agendacenter,https://www.hanovercounty.gov,https://www.hanovercounty.gov/AgendaCenter,yes,18 agendas in the last 90 days
+va-hanover-county,VA,Hanover County,granicus,hanovercounty:5,https://hanovercounty.granicus.com/ViewPublisher.php?view_id=5,no,views 5-10; newest 2020 -> stale
+va-hanover-county-public-schools,VA,Hanover County Public Schools,boarddocs,vsba/hcpsva,https://go.boarddocs.com/vsba/hcpsva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-harrisonburg-city-public-schools,VA,Harrisonburg City Public Schools,boarddocs,vsba/hcsva,https://go.boarddocs.com/vsba/hcsva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-henrico-county-public-schools,VA,Henrico County Public Schools,boarddocs,vsba/henrico,https://go.boarddocs.com/vsba/henrico/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-henry-county,VA,County of Henry,agendacenter,https://www.henrycountyva.gov,https://www.henrycountyva.gov/AgendaCenter,yes,14 agendas in the last 90 days
+va-henry-county-public-schools,VA,Henry County Public Schools,boarddocs,vsba/hcps,https://go.boarddocs.com/vsba/hcps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-herndon-city,VA,Town of Herndon,civicclerk,herndonva,https://herndonva.portal.civicclerk.com,yes,"ACTIVE (5 upcoming): Council, PC, HDRB, ARB"
+va-hillsville-city,VA,Hillsville town,agendacenter,https://www.townofhillsville.com,https://www.townofhillsville.com/AgendaCenter,yes,6 agendas in the last 90 days
+va-hopewell-city,VA,CITY OF HOPEWELL,agendacenter,https://www.hopewellva.gov,https://www.hopewellva.gov/AgendaCenter,yes,19 agendas in the last 90 days
+va-hopewell-city,VA,City of Hopewell,civicclerk,hopewellva,https://hopewellva.portal.civicclerk.com,yes,no events
+va-king-george-county,VA,King George County,agendacenter,https://www.kinggeorgecountyva.gov,https://www.kinggeorgecountyva.gov/AgendaCenter,yes,31 agendas in the last 90 days
+va-king-george-county-public-schools,VA,King George County School District,boarddocs,vsba/kgcs,https://go.boarddocs.com/vsba/kgcs/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-king-william-county-public-schools,VA,King William County Public Schools,boarddocs,vsba/kwcps,https://go.boarddocs.com/vsba/kwcps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-lancaster-county-public-schools,VA,Lancaster County Public Schools,boarddocs,vsba/lcs,https://go.boarddocs.com/vsba/lcs/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-lee-county-public-schools,VA,Lee County Public Schools,boarddocs,vsba/lcpsva,https://go.boarddocs.com/vsba/lcpsva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-loudoun-county,VA,Loudoun County,escribe,loudoun,https://pub-loudoun.escribemeetings.com,yes,ACTIVE: BOS business meetings/public hearings/committees/Planning Commission through Jan 2027
+va-loudoun-county-public-schools,VA,Loudoun County Public Schools,boarddocs,vsba/loudoun,https://go.boarddocs.com/vsba/loudoun/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-louisa-county,VA,Louisa County,agendacenter,https://www.louisacounty.gov,https://www.louisacounty.gov/AgendaCenter,yes,11 agendas in the last 90 days
+va-lunenburg-county-public-schools,VA,Lunenburg County Public Schools,boarddocs,vsba/lunenburg,https://go.boarddocs.com/vsba/lunenburg/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-lynchburg-city,VA,City of Lynchburg,civicclerk,lynchburgva,https://lynchburgva.portal.civicclerk.com,yes,ACTIVE (1 upcoming)
+va-lynchburg-city,VA,City of Lynchburg,granicus,lynchburg:2,https://lynchburg.granicus.com/ViewPublisher.php?view_id=2,no,views 2/4; RSS newest 2022 -> stale (Lynchburg now on CivicClerk)
+va-lynchburg-city-public-schools,VA,Lynchburg City Schools ,boarddocs,va/lynchburg,https://go.boarddocs.com/va/lynchburg/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-madison-county,VA,Madison County,agendacenter,https://www.madisonco.virginia.gov,https://www.madisonco.virginia.gov/AgendaCenter,yes,18 agendas in the last 90 days
+va-madison-county-public-schools,VA,Madison County Public Schools,boarddocs,vsba/madison,https://go.boarddocs.com/vsba/madison/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-manassas-city-public-schools,VA,Manassas City Public Schools,boarddocs,va/mcpsva,https://go.boarddocs.com/va/mcpsva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-marion-city,VA,Marion town,agendacenter,https://www.marionva.org,https://www.marionva.org/AgendaCenter,yes,7 agendas in the last 90 days
+va-martinsville-city,VA,City of Martinsville,civicclerk,martinsvilleva,https://martinsvilleva.portal.civicclerk.com,yes,ACTIVE (1 upcoming)
+va-mathews-county-public-schools,VA,Mathews County Public Schools,boarddocs,vsba/mcsva,https://go.boarddocs.com/vsba/mcsva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-mecklenburg-county,VA,Mecklenburg County,agendacenter,https://www.mecklenburgva.com,https://www.mecklenburgva.com/AgendaCenter,yes,10 agendas in the last 90 days
+va-middlesex-county,VA,Middlesex County,agendacenter,https://www.co.middlesex.va.us,https://www.co.middlesex.va.us/AgendaCenter,yes,20 agendas in the last 90 days
+va-montgomery-county-public-schools,VA,Montgomery County Public Schools,boarddocs,vsba/mcps,https://go.boarddocs.com/vsba/mcps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-nelson-county-public-schools,VA,Nelson County Public Schools ,boarddocs,va/nelson,https://go.boarddocs.com/va/nelson/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-new-kent-county-public-schools,VA,New Kent County Public Schools,boarddocs,vsba/nkcps,https://go.boarddocs.com/vsba/nkcps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-new-market-city,VA,New Market town,agendacenter,https://www.newmarketvirginia.com,https://www.newmarketvirginia.com/AgendaCenter,yes,12 agendas in the last 90 days
+va-newport-news-city,VA,City of Newport News,agendacenter,https://www.nnva.gov,https://www.nnva.gov/AgendaCenter,yes,1 agendas in the last 90 days
+va-norfolk-city,VA,City of Norfolk,agendacenter,https://www.norfolk.gov,https://www.norfolk.gov/AgendaCenter,yes,16 agendas in the last 90 days
+va-norfolk-city,VA,City of Norfolk,civicclerk,norfolkva,https://norfolkva.portal.civicclerk.com,no,tenant exists; latest event Oct 2026 (CivicPlus Training category) - unclear
+va-norfolk-city,VA,City of Norfolk,granicus,norfolkva:1,https://norfolkva.granicus.com/ViewPublisher.php?view_id=1,no,"""Legistar View"" (v1, empty) + training clip Sep 2026; onboarding Legistar/Granicus agenda"
+va-norfolk-city-public-schools,VA,Norfolk Public Schools,boarddocs,vsba/nps,https://go.boarddocs.com/vsba/nps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-northumberland-county,VA,Northumberland County,agendacenter,https://www.co.northumberland.va.us,https://www.co.northumberland.va.us/AgendaCenter,yes,13 agendas in the last 90 days
+va-orange-city,VA,Town of Orange,civicclerk,orangeva,https://orangeva.portal.civicclerk.com,no,stale (last 2024)
+va-page-county,VA,Page County,agendacenter,https://www.pagecounty.virginia.gov,https://www.pagecounty.virginia.gov/AgendaCenter,yes,21 agendas in the last 90 days
+va-patrick-county,VA,Patrick County,agendacenter,https://www.co.patrick.va.us,https://www.co.patrick.va.us/AgendaCenter,yes,19 agendas in the last 90 days
+va-petersburg-city,VA,City of Petersburg,agendacenter,https://www.petersburgva.gov,https://www.petersburgva.gov/AgendaCenter,yes,17 agendas in the last 90 days
+va-petersburg-city,VA,City of Petersburg,civicclerk,petersburgva,https://petersburgva.portal.civicclerk.com,yes,City Council; last event 2026-12-08
+va-petersburg-city-public-schools,VA,Petersburg City School Board,boarddocs,vsba/pitpsva,https://go.boarddocs.com/vsba/pitpsva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-pittsylvania-county-public-schools,VA,Pittsylvania County Schools ,boarddocs,vsba/pcsva,https://go.boarddocs.com/vsba/pcsva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-poquoson-city,VA,City of Poquoson,agendacenter,https://www.poquoson-va.gov,https://www.poquoson-va.gov/AgendaCenter,yes,11 agendas in the last 90 days
+va-poquoson-city-public-schools,VA,Poquoson City Public Schools ,boarddocs,va/poquoson,https://go.boarddocs.com/va/poquoson/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-portsmouth-city,VA,City of Portsmouth,granicus,portsmouthva:1,https://portsmouthva.granicus.com/ViewPublisher.php?view_id=1,no,views 1-2; latest item Oct 2026
+va-portsmouth-city-public-schools,VA,Portsmouth Public Schools,boarddocs,vsba/portsmouth,https://go.boarddocs.com/vsba/portsmouth/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-powhatan-county,VA,County of Powhatan,agendacenter,https://www.powhatanva.gov,https://www.powhatanva.gov/AgendaCenter,yes,28 agendas in the last 90 days
+va-prince-edward-county-public-schools,VA,Prince Edward County Public Schools,boarddocs,vsba/pecps,https://go.boarddocs.com/vsba/pecps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-prince-george-county,VA,"Prince George County, Virginia",boarddocs,va/princegeorge,https://go.boarddocs.com/va/princegeorge/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-prince-william-county,VA,Prince William County,granicus,pwcgov:2,https://pwcgov.granicus.com/ViewPublisher.php?view_id=2,yes,"view 2 ""Streaming Media Archive""; agenda = S3 .html; BOCS 2026-12-15 present"
+va-prince-william-county-public-schools,VA,Prince William County Public Schools,boarddocs,vsba/pwcs,https://go.boarddocs.com/vsba/pwcs/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-pulaski-county,VA,"County of Pulaski, Virginia",boarddocs,va/copva,https://go.boarddocs.com/va/copva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-purcellville-city,VA,Town of Purcellville,civicclerk,purcellvilleva,https://purcellvilleva.portal.civicclerk.com,yes,active categories; 1 upcoming placeholder
+va-radford-city,VA,City of Radford,agendacenter,https://www.radfordva.gov,https://www.radfordva.gov/AgendaCenter,yes,16 agendas in the last 90 days
+va-rappahannock-county,VA,"Rappahannock County, Virginia - 3 Library Road | P.O. Box 519 | Washington, VA 22747 | (540) 675-5330 ",boarddocs,va/corva,https://go.boarddocs.com/va/corva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-richmond-city,VA,City of Richmond,granicus,richmondva:1,https://richmondva.granicus.com/ViewPublisher.php?view_id=1,yes,view 1; agendas are Legistar PDFs; clips not indexed
+va-richmond-city,VA,City of Richmond,legistar,richmondva,https://richmondva.legistar.com,check,Not tested: Legistar refused our test network. confirmed via legistar2.granicus.com/richmondva links
+va-richmond-city-public-schools,VA,Richmond Public Schools,boarddocs,vsba/richmond,https://go.boarddocs.com/vsba/richmond/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-richmond-county-public-schools,VA,Richmond County Public Schools,boarddocs,vsba/rcps,https://go.boarddocs.com/vsba/rcps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-roanoke-city,VA,Roanoke city,agendacenter,https://www.roanokeva.gov,https://www.roanokeva.gov/AgendaCenter,yes,2 agendas in the last 90 days
+va-roanoke-city,VA,City of Roanoke,civicclerk,roanokeva,https://roanokeva.portal.civicclerk.com,yes,ACTIVE City Council
+va-roanoke-city-public-schools,VA,City of Roanoke School Board,boarddocs,vsba/roacps,https://go.boarddocs.com/vsba/roacps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-roanoke-county,VA,Roanoke County,primegov,roanoke,https://roanoke.primegov.com/public/portal,no,Board of Supervisors meetings Jun-Nov 2026; upcoming currently empty
+va-rockbridge-county,VA,Rockbridge County,agendacenter,https://www.co.rockbridge.va.us,https://www.co.rockbridge.va.us/AgendaCenter,yes,14 agendas in the last 90 days
+va-rockbridge-county-public-schools,VA,Rockbridge County Public Schools,boarddocs,vsba/rockva,https://go.boarddocs.com/vsba/rockva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-rockingham-county,VA,County of Rockingham,agendacenter,https://www.rockinghamcountyva.gov,https://www.rockinghamcountyva.gov/AgendaCenter,yes,9 agendas in the last 90 days
+va-rockingham-county-public-schools,VA,Rockingham County Public Schools VA ,boarddocs,va/rockingham,https://go.boarddocs.com/va/rockingham/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-russell-county,VA,Russell County Board of Supervisors,agendacenter,https://www.russellcountyva.gov,https://www.russellcountyva.gov/AgendaCenter,yes,4 agendas in the last 90 days
+va-russell-county,VA,Russell County,agendacenter,https://www.russellcountyva.us,https://www.russellcountyva.us/AgendaCenter,yes,4 agendas in the last 90 days
+va-russell-county-public-schools,VA,Russell County Public Schools,boarddocs,vsba/russell,https://go.boarddocs.com/vsba/russell/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-salem-city,VA,City of Salem,civicclerk,salemva,https://salemva.portal.civicclerk.com,yes,ACTIVE City Council/EDA/PC/BZA
+va-scott-county,VA,Scott County Board of Supervisors,agendacenter,https://www.scottcountyva.gov,https://www.scottcountyva.gov/AgendaCenter,yes,3 agendas in the last 90 days
+va-shenandoah-county,VA,County of Shenandoah,agendacenter,https://www.shenandoahcountyva.gov,https://www.shenandoahcountyva.gov/AgendaCenter,yes,32 agendas in the last 90 days
+va-shenandoah-county-public-schools,VA,Shenandoah County Public Schools,boarddocs,vsba/shenandoah,https://go.boarddocs.com/vsba/shenandoah/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-smithfield-city,VA,Town of Smithfield,agendacenter,https://www.smithfieldva.gov,https://www.smithfieldva.gov/AgendaCenter,yes,12 agendas in the last 90 days
+va-smyth-county-public-schools,VA,Smyth County School Board,boarddocs,vsba/smyth,https://go.boarddocs.com/vsba/smyth/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-southampton-county-public-schools,VA,Southampton County Public Schools,boarddocs,vsba/shcova,https://go.boarddocs.com/vsba/shcova/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-spotsylvania-county-public-schools,VA,Spotsylvania County Public Schools,boarddocs,vsba/scs,https://go.boarddocs.com/vsba/scs/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-stafford-county-public-schools,VA,School Board of Stafford County,boarddocs,vsba/scpsva,https://go.boarddocs.com/vsba/scpsva/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-suffolk-city,VA,Suffolk city,agendacenter,https://www.suffolkva.us,https://www.suffolkva.us/AgendaCenter,yes,47 agendas in the last 90 days
+va-suffolk-city,VA,City of Suffolk,granicus,suffolkva:2,https://suffolkva.granicus.com/ViewPublisher.php?view_id=2,no,view 2; RSS newest item 2024; may be stale or ordering quirk
+va-virginia-beach-city,VA,City of Virginia Beach,primegov,virginiabeach,https://virginiabeach.primegov.com/public/portal,no,real meetings in 2024 only + TEST in 2026 -> inactive/onboarding
+va-warren-county,VA,Warren County,civicclerk,warrencountyva,https://warrencountyva.portal.civicclerk.com,yes,BOS/PC/etc; 1 upcoming placeholder
+va-waynesboro-city,VA,Waynesboro city,agendacenter,https://www.waynesboro.va.us,https://www.waynesboro.va.us/AgendaCenter,yes,20 agendas in the last 90 days
+va-waynesboro-city-public-schools,VA,Waynesboro Public Schools ,boarddocs,vsba/waynesboro,https://go.boarddocs.com/vsba/waynesboro/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-williamsburg-james-city-county-public-schools,VA,Williamsburg-James City County Public Schools,boarddocs,vsba/wjcc,https://go.boarddocs.com/vsba/wjcc/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-winchester-city-public-schools,VA,Winchester Public Schools,boarddocs,vsba/wps,https://go.boarddocs.com/vsba/wps/Board.nsf/Public,no,BoardDocs robots.txt asks crawlers to stay away; enable only with permission from Diligent.
+va-wise-city,VA,Wise town,agendacenter,https://www.townofwise.net,https://www.townofwise.net/AgendaCenter,yes,4 agendas in the last 90 days
+va-wise-county,VA,Wise County,agendacenter,https://www.wisecounty.org,https://www.wisecounty.org/AgendaCenter,yes,5 agendas in the last 90 days
+va-woodstock-city,VA,Town of Woodstock,agendacenter,https://www.woodstockva.gov,https://www.woodstockva.gov/AgendaCenter,yes,13 agendas in the last 90 days
+va-wythe-county,VA,Wythe County,agendacenter,https://www.wytheco.org,https://www.wytheco.org/AgendaCenter,yes,22 agendas in the last 90 days
+va-wytheville-city,VA,Town of Wytheville,civicclerk,wythevilleva,https://wythevilleva.portal.civicclerk.com,yes,no events
+va-york-county,VA,County of York,agendacenter,https://www.yorkcounty.gov,https://www.yorkcounty.gov/AgendaCenter,yes,4 agendas in the last 90 days
+va-york-county,VA,York County,granicus,yorkcounty:2,https://yorkcounty.granicus.com/ViewPublisher.php?view_id=2,no,view 2; newest 2017 -> stale
