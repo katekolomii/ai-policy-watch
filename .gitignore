@@ -9,3 +9,7 @@ health.txt
 alert.md
 *.tmp
 .DS_Store
+data/tracker.sqlite
+data/cache/
+*.sqlite
+.claude/

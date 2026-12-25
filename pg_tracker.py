@@ -2,8 +2,8 @@
 AI policy tracker: Legistar source (v0.2)
 
 For every Legistar place in places.py, pulls council legislation and meetings
-from the public Legistar Web API, keeps the items that touch AI or automated
-systems, and merges them into tracker.json for the dashboard.
+from the public Legistar Web API, keeps the items that touch AI, data or digital
+services (topics.py), and merges them into tracker.json for the dashboard.
 
 What it builds for each bill or resolution:
   * a timeline of every action (introduced, referred, hearing, vote) with the
@@ -39,53 +39,8 @@ from places import dashboard_places, legistar_places
 
 PAGE = 1000  # Legistar caps $top at 1000
 
-# Stage 1: relevance. Strong terms alone qualify; weak terms need a second hit.
-STRONG = [
-    r"artificial intelligence", r"\bA\.?I\.?\b", r"machine learning",
-    r"algorithm", r"automated decision", r"generative", r"chatbot",
-    r"facial recognition", r"biometric", r"large language model",
-    r"predictive (policing|analytics)", r"deepfake", r"synthetic media",
-    r"data cent(er|re)",
-]
-WEAK = [
-    r"surveillance", r"automated", r"camera", r"license plate",
-    r"data privacy", r"personal (data|information)", r"cyber",
-    r"information technology", r"software", r"digital",
-    r"technology", r"broadband",
-]
-
-# Stage 2: topic taxonomy. An item can carry several topics.
-TOPICS = {
-    "Children and youth safety": [r"child", r"minor", r"youth", r"student", r"school", r"PGCPS"],
-    "Government use of AI": [r"county (services|agencies|government)", r"Office of Information Technology",
-                             r"\bOIT\b", r"procure", r"task force", r"service delivery", r"executive order"],
-    "Policing and surveillance": [r"police", r"surveillance", r"facial recognition", r"license plate",
-                                  r"camera", r"sheriff", r"biometric"],
-    "Health and human services": [r"health", r"hospital", r"medicaid", r"social services", r"behavioral"],
-    "Workforce and economic development": [r"workforce", r"employ", r"job", r"economic", r"business",
-                                           r"innovation", r"grant"],
-    "Education": [r"education", r"school", r"universit", r"college", r"curricul", r"instruction"],
-    "Data privacy and security": [r"privacy", r"personal (data|information)", r"cyber", r"security"],
-    "Energy, land use and data centers": [r"data center", r"zoning", r"energy", r"utility", r"land use"],
-    "Elections and information integrity": [r"election", r"deepfake", r"synthetic media", r"campaign"],
-}
-
-
-def hits(text, patterns):
-    return [p for p in patterns if re.search(p, text or "", re.I)]
-
-
-def is_relevant(text):
-    if hits(text, STRONG):
-        return True
-    return len(hits(text, WEAK)) >= 2
-
-
-def tag_topics(text):
-    found = [t for t, pats in TOPICS.items() if hits(text, pats)]
-    if not found:
-        found = ["Government use of AI"]
-    return found
+# What counts as in scope, the topic list and the relevance levels live in topics.py.
+from topics import is_relevant, tag_topics  # noqa: E402
 
 
 def iso(d):
@@ -237,7 +192,7 @@ def fetch_events(api, since, until, tracked):
                 "place": api.place["key"], "jurisdiction": api.place["name"], "level": api.place["level"],
                 "type": "Hearing or briefing", "number": None,
                 "title": "%s: %s meeting" % (api.place["name"], e.get("EventBodyName")),
-                "summary": "AI-related agenda items: " + "; ".join(t or "" for t in loose[:3]),
+                "summary": "Agenda items in scope: " + "; ".join(t or "" for t in loose[:3]),
                 "agenda_ai": [{"title": (t or "")[:200]} for t in loose],
                 "status": "Upcoming" if d >= today else "Held",
                 "body": e.get("EventBodyName"), "date": d, "time": e.get("EventTime"),

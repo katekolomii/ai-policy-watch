@@ -36,8 +36,12 @@ from places import PLACES
 
 BASE = "https://v3.openstates.org"
 KEY = os.environ.get("OPENSTATES_API_KEY")
+# One search per phrase; topics.py then decides which results are in scope.
 QUERIES = ["artificial intelligence", "algorithm", "machine learning", "facial recognition",
-           "automated decision", "deepfake", "generative", "synthetic media", "biometric", "data center"]
+           "automated decision", "deepfake", "generative", "synthetic media", "biometric", "data center",
+           "data governance", "open data", "chief data officer", "data sharing", "digital services",
+           "information technology", "cybersecurity", "broadband", "digital equity", "web accessibility",
+           "procurement technology", "license plate reader", "consumer data privacy"]
 PER_PAGE = 20
 PAUSE = 1.2   # seconds between calls; free keys are rate limited
 
