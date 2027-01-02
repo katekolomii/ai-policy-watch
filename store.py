@@ -1,15 +1,21 @@
 """
-Shared helpers for reading and writing tracker.json and state.json.
+Shared helpers for reading and writing the tracker's data.
 
-tracker.json holds every item plus a "sources" record per source, so the
-dashboard and the health check can show when each source last worked.
-state.json holds one cursor per source, so one source failing never skips
-data for another.
+Every source calls load(), merges its items, and calls save(). Records live in
+the SQLite database (db.py); save() also exports tracker.json, the file the
+dashboard reads. state.json holds one cursor per source, so one source failing
+never skips data for another.
+
+If the database is missing (a fresh checkout), load() starts from tracker.json,
+so nothing is lost and the next save() rebuilds the database.
 """
 
 import json
 import os
 from datetime import date, datetime
+
+import db
+import topics
 
 OUT = "tracker.json"
 STATE = "state.json"
@@ -33,34 +39,118 @@ def load_env(path=ENV_FILE):
 
 load_env()      # runs on import, before the other scripts read their keys
 
-# Fields added by people or by Claude that a fresh fetch must not overwrite.
-KEEP_ON_REFRESH = ("ai", "one_line", "needs_review", "reviewed", "analyst_note")
+# Fields added by people, by Claude or by a slower pass that a fresh fetch must not overwrite.
+KEEP_ON_REFRESH = ("ai", "one_line", "needs_review", "reviewed", "analyst_note", "remarks", "talk_checked")
 
 
 def now():
     return datetime.now().isoformat(timespec="minutes")
 
 
-def load(path=OUT):
+def _defaults(data):
+    for k, v in (("items", []), ("people", []), ("sources", {}), ("places", []), ("governments", [])):
+        data.setdefault(k, v)
+    return data
+
+
+def load_json(path=OUT):
     if os.path.exists(path):
         with open(path) as f:
             data = json.load(f)
     else:
         data = {}
-    data.setdefault("items", [])
-    data.setdefault("people", [])
-    data.setdefault("sources", {})
-    data.setdefault("places", [])
+    return upgrade(_defaults(data))
+
+
+def load(path=OUT):
+    """Everything the sources need: items, people, sources, places, governments."""
+    if not db.exists():
+        return load_json(path)
+    con = db.connect()
+    data = {
+        "items": db.read_items(con),
+        "people": db.read_rows(con, "people"),
+        "sources": db.read_rows(con, "sources"),
+        "governments": db.read_rows(con, "governments"),
+        "places": db.get_meta(con, "places", []),
+        "new_this_run": db.get_meta(con, "new_this_run", []),
+    }
+    con.close()
+    return upgrade(_defaults(data))
+
+
+def upgrade(data):
+    """Bring records saved by older versions up to date."""
+    for it in data["items"]:
+        if any(t in topics.RENAMED or t not in topics.TOPICS for t in it.get("topics") or []):
+            it["topics"] = topics.tag_topics(" ".join(filter(None, [it.get("title"), it.get("summary"),
+                                                                     it.get("full_text"), it.get("one_line")])))
+        it.setdefault("state", db.state_of(it))
     return data
 
 
-def save(data, path=OUT):
+def finish_item(it):
+    """Fields every record gets on save, whatever its source."""
+    it["level_guess"] = topics.guess_level(it)
+    it["relevance"] = topics.level_of(it)
+    it["upcoming"] = (it.get("date") or "") >= date.today().isoformat()
+    if it.get("first_seen") and it.get("date"):
+        # how far ahead we found it: the number that matters for reaching out in time
+        it["lead_days"] = (date.fromisoformat(it["date"]) - date.fromisoformat(it["first_seen"][:10])).days
+    return it
+
+
+def save(data, path=OUT, export=True):
     data["generated"] = now()
-    data["items"] = sorted(data["items"], key=lambda x: x.get("date") or "", reverse=True)
+    data["items"] = sorted((finish_item(i) for i in data["items"]), key=lambda x: x.get("date") or "", reverse=True)
+    con = db.connect()
+    db.write_items(con, data["items"], lambda i: i["relevance"])
+    db.write_rows(con, "people", data.get("people") or [])
+    db.write_rows(con, "sources", list((data.get("sources") or {}).items()))
+    if data.get("governments"):
+        db.write_rows(con, "governments", data["governments"])
+    db.set_meta(con, "places", data.get("places") or [])
+    db.set_meta(con, "new_this_run", data.get("new_this_run") or [])
+    con.close()
+    if export:
+        export_json(data, path)
+
+
+def export_json(data, path=OUT):
+    """The dashboard's file. One record per line, so it stays readable in a diff
+    without the size that full indentation adds."""
+    import governments                          # imported here so sources that never export stay light
+    data["governments"] = governments.attach(data) or data.get("governments") or []
+    out = {k: data.get(k) for k in ("generated", "new_this_run", "sources", "places", "people")}
+    out["coverage"] = coverage(data["governments"])
     tmp = path + ".tmp"
     with open(tmp, "w") as f:
-        json.dump(data, f, indent=2)
+        f.write("{\n")
+        for k, v in out.items():
+            f.write("%s: %s,\n" % (json.dumps(k), json.dumps(v, separators=(",", ":"))))
+        for k in ("governments", "items"):
+            rows = data.get(k) or []
+            f.write('"%s": [\n' % k)
+            f.write(",\n".join(json.dumps(r, separators=(",", ":")) for r in rows))
+            f.write("\n]%s\n" % ("," if k == "governments" else ""))
+        f.write("}\n")
     os.replace(tmp, path)
+
+
+def coverage(governments):
+    """Per state: how many governments exist and how many a working source reaches."""
+    out = {}
+    for g in governments:
+        s = out.setdefault(g["state"], {"total": 0, "reached": 0, "upcoming_agendas": 0, "by_kind": {}})
+        k = s["by_kind"].setdefault(g.get("kind") or "other", {"total": 0, "reached": 0})
+        s["total"] += 1
+        k["total"] += 1
+        if any(x.get("meetings") for x in g.get("sources") or []):
+            s["reached"] += 1
+            k["reached"] += 1
+        if any(x.get("upcoming") for x in g.get("sources") or []):
+            s["upcoming_agendas"] += 1
+    return out
 
 
 def merge(data, fresh, drop_ids=()):

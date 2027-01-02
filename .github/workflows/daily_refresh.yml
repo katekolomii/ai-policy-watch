@@ -4,6 +4,11 @@ name: AI tracker daily refresh
 # Each source runs on its own, so one failing source never blocks the others.
 # Whatever worked is committed; if anything failed or a source went stale,
 # the last step opens (or comments on) an issue labeled tracker-alert.
+#
+# Records live in data/tracker.sqlite, kept between runs as an asset of the
+# release tagged "data" (with dated copies for two weeks). tracker.json is the
+# export the dashboard reads; it is still committed. If the database is
+# missing, it is rebuilt from tracker.json, so nothing is lost.
 on:
   schedule:
     - cron: "23 11,21 * * *"   # about 6:23 and 16:23 Eastern in winter
@@ -16,7 +21,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     permissions:
       contents: write
       issues: write
@@ -31,9 +36,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install --quiet requests anthropic pyflakes
+      - run: pip install --quiet requests anthropic pyflakes pytest openpyxl
       - name: Lint
-        run: python -m pyflakes *.py
+        run: python -m pyflakes *.py tests/*.py && python -m pytest -q
+
+      - name: Restore the database
+        run: |
+          mkdir -p data
+          gh release download data --pattern tracker.sqlite --dir data 2>/dev/null \
+            || python db.py import tracker.json
 
       - name: County councils (Legistar)
         id: legistar
@@ -53,6 +64,19 @@ jobs:
         if: ${{ env.HAMLET_API_KEY != '' }}
         continue-on-error: true
         run: python hamlet_source.py --max-minutes 20
+      - name: Upcoming agendas (agenda portals)
+        id: agendas
+        continue-on-error: true
+        run: python agendas.py --max-minutes 20
+      - name: Technology solicitations (procurement)
+        id: procurement
+        continue-on-error: true
+        run: python procurement_source.py
+      - name: What was said in meetings (skipped without Claude and Hamlet keys)
+        id: talk
+        if: ${{ env.ANTHROPIC_API_KEY != '' && env.HAMLET_API_KEY != '' }}
+        continue-on-error: true
+        run: python talk.py --limit 40
       - name: Claude classification (skipped without a key)
         id: classify
         if: ${{ env.ANTHROPIC_API_KEY != '' }}
@@ -63,6 +87,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          python -c "import store; store.save(store.load())"   # one fresh export after every source
           git add tracker.json state.json
           if git diff --cached --quiet; then
             echo "No changes."
@@ -75,20 +100,32 @@ jobs:
             echo "::error::push failed"; exit 1
           fi
 
+      - name: Save the database
+        if: ${{ always() }}
+        run: |
+          [ -f data/tracker.sqlite ] || exit 0
+          gh release view data >/dev/null 2>&1 \
+            || gh release create data --title "Tracker database" --notes "data/tracker.sqlite, updated by the daily refresh. Not a software release."
+          cp data/tracker.sqlite "data/tracker-$(date -u +%Y-%m-%d).sqlite"
+          gh release upload data data/tracker.sqlite "data/tracker-$(date -u +%Y-%m-%d).sqlite" --clobber
+          # keep two weeks of dated copies
+          gh release view data --json assets --jq '.assets[].name' | grep -E '^tracker-[0-9-]+\.sqlite$' | sort | head -n -14 \
+            | while read -r old; do gh release delete-asset data "$old" --yes; done
+
       - name: Health check
         id: health
         continue-on-error: true
         run: python digest.py --health | tee health.txt
 
       - name: Alert on problems
-        if: ${{ steps.legistar.outcome == 'failure' || steps.moco.outcome == 'failure' || steps.state.outcome == 'failure' || steps.hamlet.outcome == 'failure' || steps.classify.outcome == 'failure' || steps.health.outcome == 'failure' }}
+        if: ${{ steps.legistar.outcome == 'failure' || steps.moco.outcome == 'failure' || steps.state.outcome == 'failure' || steps.hamlet.outcome == 'failure' || steps.classify.outcome == 'failure' || steps.agendas.outcome == 'failure' || steps.procurement.outcome == 'failure' || steps.talk.outcome == 'failure' || steps.health.outcome == 'failure' }}
         run: |
           gh label create tracker-alert --color B42318 --description "Tracker refresh problems" 2>/dev/null || true
           RUN="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           {
             echo "The scheduled refresh had problems on $(date -u +%Y-%m-%d)."
             echo
-            echo "Step results: Legistar ${{ steps.legistar.outcome }}, Maryland ${{ steps.state.outcome }}, Hamlet ${{ steps.hamlet.outcome }}, Claude ${{ steps.classify.outcome }}."
+            echo "Step results: Legistar ${{ steps.legistar.outcome }}, Maryland ${{ steps.state.outcome }}, Hamlet ${{ steps.hamlet.outcome }}, agendas ${{ steps.agendas.outcome }}, procurement ${{ steps.procurement.outcome }}, talk ${{ steps.talk.outcome }}, Claude ${{ steps.classify.outcome }}."
             echo
             if [ -s health.txt ]; then echo "Health check:"; sed 's/^/- /' health.txt; echo; fi
             echo "Logs: $RUN"

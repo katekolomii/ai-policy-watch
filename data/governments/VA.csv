@@ -1,0 +1,496 @@
+id,state,name,kind,county,census_id,nces_id,parent_id,population,population_year,expenditure,finance_year,website,dotgov
+va-accomack-county,VA,Accomack County,county,Accomack,114501,,,33859,2025,131607000,2022,http://WWW.CO.ACCOMACK.VA.US,accomack.gov
+va-albemarle-county,VA,Albemarle County,county,Albemarle,176667,,,118356,2025,546196000,2022,http://www.albemarle.org,
+va-alleghany-county,VA,Alleghany County,county,Alleghany,136002,,,14546,2025,72763000,2022,http://WWW.CO.ALLEGHANY.VA.US,
+va-amelia-county,VA,Amelia County,county,Amelia,176668,,,13632,2025,41413000,2022,http://www.ameliacova.com,
+va-amherst-county,VA,Amherst County,county,Amherst,194523,,,31962,2025,103375000,2022,http://www.countyofamherst.com,amherstva.gov
+va-appomattox-county,VA,Appomattox County,county,Appomattox,211885,,,17172,2025,49521000,2022,http://www.appomattoxcountyva.gov,appomattoxva.gov
+va-arlington-county,VA,Arlington County,county,Arlington,176669,,,243931,2025,2003608000,2022,http://www.arlingtonva.us/,arlingtoncountyva.gov
+va-augusta-county,VA,Augusta County,county,Augusta,194524,,,78940,2025,231743000,2022,http://www.co.augusta.va.us/,augustacounty-va.gov
+va-bath-county,VA,Bath County,county,Bath,176670,,,4076,2025,22560000,2022,http://www.bathcountyva.org,bathcountyva.gov
+va-bedford-county,VA,Bedford County,county,Bedford,205568,,,83059,2025,244710000,2022,http://www.bedfordcountyva.gov,bedfordva.gov
+va-bland-county,VA,Bland County,county,Bland,114507,,,6151,2025,24462000,2022,,
+va-botetourt-county,VA,Botetourt County,county,Botetourt,176671,,,34144,2025,101541000,2022,http://www.botetourt.org,botetourtva.gov
+va-brunswick-county,VA,Brunswick County,county,Brunswick,136003,,,15727,2025,56744000,2022,http://www.brunswickco.com,
+va-buchanan-county,VA,Buchanan County,county,Buchanan,176672,,,18492,2025,90400000,2022,http://www.buchanancountyonline.com,buchanan-va.gov
+va-buckingham-county,VA,Buckingham County,county,Buckingham,136004,,,17137,2025,48903000,2022,http://www.buckinghamcountyva.org,buckinghamva.gov
+va-campbell-county,VA,Campbell County,county,Campbell,114509,,,55629,2025,166381000,2022,http://www.campbellcountyva.gov,campbellcountyva.gov
+va-caroline-county,VA,Caroline County,county,Caroline,136005,,,34413,2025,100615000,2022,http://www.visitcaroline.com,
+va-carroll-county,VA,Carroll County,county,Carroll,176673,,,29299,2025,101531000,2022,http://www.carrollcountyva.org/,carrollcountyva.gov
+va-charles-city-county,VA,Charles City County,county,Charles City,191744,,,6623,2025,32281000,2022,http://www.co.charlescity.va.us,
+va-charlotte-county,VA,Charlotte County,county,Charlotte,176674,,,11401,2025,46534000,2022,http://www.charlotteva.com,
+va-chesterfield-county,VA,Chesterfield County,county,Chesterfield,194525,,,397148,2025,1682924000,2022,http://www.chesterfield.gov,
+va-clarke-county,VA,Clarke County,county,Clarke,205569,,,15609,2025,45665000,2022,http://www.clarkecounty.gov,clarkecounty.gov
+va-craig-county,VA,Craig County,county,Craig,187850,,,4800,2025,14641000,2022,http://www.craigcountyva.gov,craigcountyva.gov
+va-culpeper-county,VA,Culpeper County,county,Culpeper,136006,,,57666,2025,195927000,2022,http://web.culpepercounty.gov/,culpeperpolice.gov
+va-cumberland-county,VA,Cumberland County,county,Cumberland,176675,,,10352,2025,33981000,2022,http://www.cumberlandcounty.virginia.gov,
+va-dickenson-county,VA,Dickenson County,county,Dickenson,205570,,,13236,2025,59646000,2022,http://www.dickensoncountyvirginia.org/,
+va-dinwiddie-county,VA,Dinwiddie County,county,Dinwiddie,176676,,,28896,2025,107020000,2022,http://www.dinwiddieva.us,dinwiddieva.gov
+va-essex-county,VA,Essex County,county,Essex,136007,,,10654,2025,39939000,2022,http://www.essex-virginia.org,essexva.gov
+va-fairfax-county,VA,Fairfax County,county,Fairfax,114514,,,1167873,2025,7106957000,2022,http://www.fairfaxcounty.gov,fairfaxva.gov
+va-fauquier-county,VA,Fauquier County,county,Fauquier,176677,,,76503,2025,308953000,2022,http://www.fauquiercounty.gov/,fauquiercounty.gov
+va-floyd-county,VA,Floyd County,county,Floyd,176678,,,15789,2025,54499000,2022,http://www.floydcora.org,floydcova.gov
+va-fluvanna-county,VA,Fluvanna County,county,Fluvanna,176679,,,28975,2025,81519000,2022,http://www.co.fluvanna.va.us/,fluvanna.gov
+va-franklin-county,VA,Franklin County,county,Franklin,136008,,,55526,2025,168963000,2022,http://www.franklincountyva.gov,franklinva.gov
+va-frederick-county,VA,Frederick County,county,Frederick,176680,,,99955,2025,338722000,2022,http://www.cu.frederick.va.us,frederickcountyva.gov
+va-giles-county,VA,Giles County,county,Giles,194526,,,16564,2025,68619000,2022,http://www.gilescounty.org/,
+va-gloucester-county,VA,Gloucester County,county,Gloucester,202736,,,40097,2025,138350000,2022,http://www.gloucesterva.info,
+va-goochland-county,VA,Goochland County,county,Goochland,191745,,,29187,2025,113111000,2022,http://www.co.goochland.va.us/,
+va-grayson-county,VA,Grayson County,county,Grayson,212133,,,15230,2025,51246000,2022,http://www.graysonvirginia.com,graysoncountyva.gov
+va-greene-county,VA,Greene County,county,Greene,176681,,,21958,2025,76970000,2022,http://www.gcva.us,greenecountyva.gov
+va-greensville-county,VA,Greensville County,county,Greensville,176682,,,11181,2025,76429000,2022,http://www.greensvillecountyva.gov,greensvillecountyva.gov
+va-halifax-county,VA,Halifax County,county,Halifax,176683,,,33447,2025,127915000,2022,,halifaxcountyva.gov
+va-hanover-county,VA,Hanover County,county,Hanover,136009,,,116423,2025,479618000,2022,http://www.co.hanover.va.us/,hanoverva.gov
+va-henrico-county,VA,Henrico County,county,Henrico,202737,,,342775,2025,1659591000,2022,http://www.co.henrico.va.us/,henrico.gov
+va-henry-county,VA,Henry County,county,Henry,209684,,,49242,2025,214147000,2022,http://www.henrycountyva.gov/,henrycountyva.gov
+va-highland-county,VA,Highland County,county,Highland,212986,,,2318,2025,9827000,2022,http://WWW.HIGHLANDCOVA.ORG,
+va-isle-of-wight-county,VA,Isle of Wight County,county,Isle of Wight,136010,,,41321,2025,203182000,2022,http://www.co.isleofwight.va.us,isleofwight.gov
+va-james-city-county,VA,James City County,county,James City,202738,,,83326,2025,300172000,2022,http://www.james-city.va.us/,jamescitycountyva.gov
+va-king-george-county,VA,King George County,county,King George,194170,,,29646,2025,104819000,2022,,kinggeorgecountyva.gov
+va-king-william-county,VA,King William County,county,King William,176684,,,19617,2025,51747000,2022,http://www.kingwilliamcounty.us/,kwc.gov
+va-king-and-queen-county,VA,King and Queen County,county,King and Queen,209685,,,6743,2025,29160000,2022,http://www.kingandqueenco.net,
+va-lancaster-county,VA,Lancaster County,county,Lancaster,194529,,,10995,2025,38896000,2022,http://www.lancova.com/,
+va-lee-county,VA,Lee County,county,Lee,176685,,,21642,2025,97253000,2022,http://leecountyvachamber.org/about-us/,
+va-loudoun-county,VA,Loudoun County,county,Loudoun,194530,,,449749,2025,2841433000,2022,http://www.loudoun.gov,loudouncountyva.gov
+va-louisa-county,VA,Louisa County,county,Louisa,187854,,,42924,2025,143247000,2022,http://www.louisacounty.gov,louisava.gov
+va-lunenburg-county,VA,Lunenburg County,county,Lunenburg,136011,,,12058,2025,36922000,2022,,lunenburgva.gov
+va-madison-county,VA,Madison County,county,Madison,209686,,,14237,2025,48352000,2022,,
+va-mathews-county,VA,Mathews County,county,Mathews,176686,,,8529,2025,32700000,2022,http://www.co.mathews.va.us/,mathewscountyva.gov
+va-mecklenburg-county,VA,Mecklenburg County,county,Mecklenburg,209687,,,30747,2025,217280000,2022,http://www.mecklenburgva.com,
+va-middlesex-county,VA,Middlesex County,county,Middlesex,136012,,,10841,2025,65601000,2022,http://www.co.middlesex.va.us/,
+va-montgomery-county,VA,Montgomery County,county,Montgomery,176687,,,98434,2025,303031000,2022,http://www.montgomerycountyva.gov,
+va-nelson-county,VA,Nelson County,county,Nelson,114524,,,14920,2025,52494000,2022,http://www.nelsoncounty.com/,nelsoncounty-va.gov
+va-new-kent-county,VA,New Kent County,county,New Kent,136013,,,28022,2025,77311000,2022,http://www.co.newkent.va.us/,newkent.gov
+va-northampton-county,VA,Northampton County,county,Northampton,176688,,,11879,2025,85294000,2022,http://www.co.northampton.va.us,
+va-northumberland-county,VA,Northumberland County,county,Northumberland,176689,,,12557,2025,41707000,2022,http://www.co.northumberland.va.us,
+va-nottoway-county,VA,Nottoway County,county,Nottoway,187855,,,15796,2025,44506000,2022,,
+va-orange-county,VA,Orange County,county,Orange,191746,,,40083,2025,115646000,2022,http://www.orangecountyva.gov,orangecounty-va.gov
+va-page-county,VA,Page County,county,Page,194531,,,23762,2025,79364000,2022,http://www.pagecounty.virginia.gov,
+va-patrick-county,VA,Patrick County,county,Patrick,176690,,,17424,2025,58969000,2022,http://www.co.patrick.va.us/,
+va-pittsylvania-county,VA,Pittsylvania County,county,Pittsylvania,176691,,,59490,2025,207384000,2022,http://www.pittgov.org,
+va-powhatan-county,VA,Powhatan County,county,Powhatan,176692,,,32591,2025,98661000,2022,,powhatanva.gov
+va-prince-edward-county,VA,Prince Edward County,county,Prince Edward,136014,,,22391,2025,66753000,2022,http://www.co.princeedward.va.us,
+va-prince-george-county,VA,Prince George County,county,Prince George,194532,,,43936,2025,141410000,2022,http://www.princegeorgeva.org,princegeorgecountyva.gov
+va-prince-william-county,VA,Prince William County,county,Prince William,176693,,,502966,2025,2587264000,2022,http://www.pwcgov.org/,princewilliamva.gov
+va-pulaski-county,VA,Pulaski County,county,Pulaski,176694,,,33586,2025,121802000,2022,http://www.pulaskicounty.org/,pulaskicountyva.gov
+va-rappahannock-county,VA,Rappahannock County,county,Rappahannock,136015,,,7439,2025,28002000,2022,http://www.rappahannockcountyva.gov,
+va-richmond-county,VA,Richmond County,county,Richmond,176695,,,9294,2025,35283000,2022,http://www.co.richmond.va.us/,rva.gov
+va-roanoke-county,VA,Roanoke County,county,Roanoke,176696,,,97150,2025,401579000,2022,http://www.roanokecountyva.gov,roanokeva.gov
+va-rockbridge-county,VA,Rockbridge County,county,Rockbridge,136016,,,22663,2025,101899000,2022,http://www.co.rockbridge.va.us/,rbsova.gov
+va-rockingham-county,VA,Rockingham County,county,Rockingham,187857,,,89316,2025,317392000,2022,http://www.rockinghamcountyva.gov/,rockinghamcountyva.gov
+va-russell-county,VA,Russell County,county,Russell,176697,,,25332,2025,97281000,2022,,
+va-scott-county,VA,Scott County,county,Scott,194533,,,21200,2025,85326000,2022,http://scottcountyva.com/,
+va-shenandoah-county,VA,Shenandoah County,county,Shenandoah,176698,,,45839,2025,143792000,2022,http://www.shenandoahcountyva.us,shenandoahcountyva.gov
+va-smyth-county,VA,Smyth County,county,Smyth,176699,,,28882,2025,92371000,2022,http://www.smythcounty.org/,smythcounty.gov
+va-southampton-county,VA,Southampton County,county,Southampton,136017,,,18110,2025,77297000,2022,http://www.southamptoncounty.org,
+va-spotsylvania-county,VA,Spotsylvania County,county,Spotsylvania,114530,,,155388,2025,573691000,2022,http://www.spotsylvania.va.us/,spotsy.gov
+va-stafford-county,VA,Stafford County,county,Stafford,176700,,,170803,2025,646686000,2022,http://www.staffordcountyva.gov,
+va-surry-county,VA,Surry County,county,Surry,136018,,,6603,2025,37650000,2022,http://www.surrycountyva.gov,
+va-sussex-county,VA,Sussex County,county,Sussex,176701,,,10755,2025,43139000,2022,,
+va-tazewell-county,VA,Tazewell County,county,Tazewell,176702,,,38635,2025,151774000,2022,http://www.tazewellcounty.org,
+va-warren-county,VA,Warren County,county,Warren,176703,,,42740,2025,146971000,2022,http://www.warrencountyva.net,
+va-washington-county,VA,Washington County,county,Washington,209688,,,53898,2025,204457000,2022,,
+va-westmoreland-county,VA,Westmoreland County,county,Westmoreland,191747,,,19715,2025,62751000,2022,http://www.westmorelandcounty.org,westmorelandva.gov
+va-wise-county,VA,Wise County,county,Wise,114537,,,34824,2025,139865000,2022,http://www.wisecounty.org/,
+va-wythe-county,VA,Wythe County,county,Wythe,176704,,,27983,2025,151654000,2022,http://www.wytheco.org,
+va-york-county,VA,York County,county,York,136019,,,71374,2025,353280000,2022,http://www.yorkcounty.gov,
+va-abingdon-city,VA,Abingdon,municipality,Washington,136053,,,8284,2025,31104000,2022,http://www.abingdon-va.gov,abingdon-va.gov
+va-accomac-city,VA,Accomac,municipality,Accomack,176705,,,522,2025,6000,2022,http://www.accomac.org,
+va-alberta-city,VA,Alberta,municipality,Brunswick,191748,,,295,2025,,,http://www.albertava.com,
+va-alexandria-city,VA,Alexandria,municipality,Alexandria City,209712,,,160662,2025,1301839000,2022,http://alexandriava.gov/,alexandriava.gov
+va-altavista-city,VA,Altavista,municipality,Campbell,194633,,,3353,2025,18763000,2022,http://www.ci.altavista.va.us/,altavistava.gov
+va-amherst-city,VA,Amherst,municipality,Amherst,176711,,,2146,2025,1940000,2022,http://www.amherstva.gov,amherstva.gov
+va-appalachia-city,VA,Appalachia,municipality,Wise,187865,,,1369,2025,2731000,2022,,
+va-appomattox-city,VA,Appomattox,municipality,Appomattox,194171,,,2025,2025,2437000,2022,http://www.townofappomattox.com,appomattoxva.gov
+va-ashland-city,VA,Ashland,municipality,Hanover,209697,,,7982,2025,13405000,2022,http://www.town.ashland.va.us/,
+va-bedford-city,VA,Bedford,municipality,Bedford,239780,,,7911,2025,31812000,2022,http://www.bedfordva.gov,bedfordva.gov
+va-belle-haven-city,VA,Belle Haven,municipality,Accomack,176706,,,544,2025,96000,2022,,
+va-berryville-city,VA,Berryville,municipality,Clarke,136027,,,4828,2025,6674000,2022,http://www.berryvilleva.gov,
+va-big-stone-gap-city,VA,Big Stone Gap,municipality,Wise,176775,,,5102,2025,19388000,2022,http://www.bigstonegap.org/,
+va-blacksburg-city,VA,Blacksburg,municipality,Montgomery,209701,,,45104,2025,104258000,2022,http://www.blacksburg.gov,blacksburg.gov
+va-blackstone-city,VA,Blackstone,municipality,Nottoway,209702,,,3389,2025,11824000,2022,http://www.townofblackstoneva.com,
+va-bloxom-city,VA,Bloxom,municipality,Accomack,114538,,,386,2025,40000,2022,,
+va-bluefield-city,VA,Bluefield,municipality,Tazewell,194634,,,4839,2025,10261000,2022,http://www.bluefieldva.org/,
+va-boones-mill-city,VA,Boones Mill,municipality,Franklin,176725,,,258,2025,193000,2022,,
+va-bowling-green-city,VA,Bowling Green,municipality,Caroline,176715,,,1284,2025,9126000,2022,http://www.townofbowlinggreen.com,townofbowlinggreenva.gov
+va-boyce-city,VA,Boyce,municipality,Clarke,176718,,,794,2025,95000,2022,http://www.townofboyceva.com,
+va-boydton-city,VA,Boydton,municipality,Mecklenburg,136037,,,301,2025,1849000,2022,http://WWW.BOYDTON.ORG,
+va-boykins-city,VA,Boykins,municipality,Southampton,176766,,,517,2025,215000,2022,,
+va-branchville-city,VA,Branchville,municipality,Southampton,176767,,,119,2025,50000,2022,,
+va-bridgewater-city,VA,Bridgewater,municipality,Rockingham,176758,,,6924,2025,12823000,2022,http://town.bridgewater.va.us/,bridgewaterva.gov
+va-bristol-city,VA,Bristol,municipality,Bristol City,114559,,,16418,2025,101264000,2022,http://www.bristolya.org,
+va-broadway-city,VA,Broadway,municipality,Rockingham,136044,,,4463,2025,8297000,2022,http://www.town.broadway.va.us/,
+va-brodnax-city,VA,Brodnax,municipality,Brunswick,187860,,,285,2025,194000,2022,,
+va-brookneal-city,VA,Brookneal,municipality,Campbell,202741,,,1083,2025,1115000,2022,http://www.brookneal.com/,
+va-buchanan-city,VA,Buchanan,municipality,Botetourt,209692,,,1212,2025,1115000,2022,,buchanan-va.gov
+va-buena-vista-city,VA,Buena Vista,municipality,Buena Vista City,194635,,,6672,2025,31859000,2022,http://www.buenavistavirginia.org/,buenavistava.gov
+va-burkeville-city,VA,Burkeville,municipality,Nottoway,176746,,,425,2025,732000,2022,,townofburkeville.gov
+va-cape-charles-city,VA,Cape Charles,municipality,Northampton,176744,,,1314,2025,4598000,2022,http://CAPECHARLES.ORG,
+va-capron-city,VA,Capron,municipality,Southampton,136050,,,138,2025,32000,2022,,
+va-cedar-bluff-city,VA,Cedar Bluff,municipality,Tazewell,176771,,,1003,2025,6708000,2022,,
+va-charlotte-court-house-city,VA,Charlotte Court House,municipality,Charlotte,176716,,,499,2025,262000,2022,,
+va-charlottesville-city,VA,Charlottesville,municipality,Charlottesville City,194177,,,44388,2025,378671000,2022,http://www.charlottesville.org/,charlottesville.gov
+va-chase-city-city,VA,Chase City,municipality,Mecklenburg,176741,,,2054,2025,4023000,2022,,
+va-chatham-city,VA,Chatham,municipality,Pittsylvania,176749,,,1191,2025,65000,2022,http://www.chatham-va.gov,chatham-va.gov
+va-cheriton-city,VA,Cheriton,municipality,Northampton,191751,,,446,2025,191000,2022,http://cheriton.esva.net/,
+va-chesapeake-city,VA,Chesapeake,municipality,Chesapeake City,114563,,,255332,2025,1214442000,2022,http://www.cityofchesapeake.net,chesapeakeva.gov
+va-chilhowie-city,VA,Chilhowie,municipality,Smyth,176765,,,1599,2025,5867000,2022,http://www.chilhowie.org,
+va-chincoteague-city,VA,Chincoteague,municipality,Accomack,209689,,,3309,2025,8529000,2022,http://www.chincoteagueva.gov,chincoteague-va.gov
+va-christiansburg-city,VA,Christiansburg,municipality,Montgomery,176743,,,22442,2025,51574000,2022,http://www.christiansburg.org,christiansburgva.gov
+va-claremont-city,VA,Claremont,municipality,Surry,191753,,,310,2025,38000,2022,,claremontva.gov
+va-clarksville-city,VA,Clarksville,municipality,Mecklenburg,209700,,,1303,2025,2913000,2022,http://www.clarksvilleva.org,
+va-cleveland-city,VA,Cleveland,municipality,Russell,114552,,,136,2025,91000,2022,,
+va-clifton-city,VA,Clifton,municipality,Fairfax,176722,,,241,2025,181000,2022,,cliftonva.gov
+va-clifton-forge-city,VA,Clifton Forge,municipality,Alleghany,194963,,,3372,2025,7228000,2022,http://www.cliftonforgeva.gov,cliftonforgeva.gov
+va-clinchco-city,VA,Clinchco,municipality,Dickenson,176721,,,227,2025,,,,
+va-clinchport-city,VA,Clinchport,municipality,Scott,114553,,,62,2025,,,,
+va-clintwood-city,VA,Clintwood,municipality,Dickenson,205571,,,1297,2025,1058000,2022,http://www.townofclintwood.com,townofclintwoodva.gov
+va-coeburn-city,VA,Coeburn,municipality,Wise,205576,,,1535,2025,6184000,2022,http://www.townofcoeburn.com/,coeburnva.gov
+va-colonial-beach-city,VA,Colonial Beach,municipality,Westmoreland,176774,,,4151,2025,18271000,2022,http://www.colonialbeachva.net,colonialbeachva.gov
+va-colonial-heights-city,VA,Colonial Heights,municipality,Colonial Heights City,176778,,,18738,2025,91632000,2022,http://www.colonialheightsva.gov,
+va-courtland-city,VA,Courtland,municipality,Southampton,114554,,,1299,2025,542000,2022,http://www.courtlandvirginia.com,
+va-covington-city,VA,Covington,municipality,Covington City,176779,,,5680,2025,34674000,2022,http://www.covington.va.us/,
+va-craigsville-city,VA,Craigsville,municipality,Augusta,136024,,,923,2025,1465000,2022,,
+va-crewe-city,VA,Crewe,municipality,Nottoway,211472,,,2279,2025,5931000,2022,http://www.townofcrewe.com,
+va-culpeper-city,VA,Culpeper,municipality,Culpeper,176720,,,22074,2025,39192000,2022,http://www.culpeperva.gov,culpeperpolice.gov
+va-damascus-city,VA,Damascus,municipality,Washington,114556,,,780,2025,1767000,2022,http://WWW.DAMASCUS.ORG,
+va-danville-city,VA,Danville,municipality,Danville City,202748,,,41647,2025,428538000,2022,http://www.danvilleva.gov,danville-va.gov
+va-dayton-city,VA,Dayton,municipality,Rockingham,202747,,,1791,2025,4427000,2022,http://www.daytonva.us,daytonva.gov
+va-dendron-city,VA,Dendron,municipality,Surry,176769,,,259,2025,,,,
+va-dillwyn-city,VA,Dillwyn,municipality,Buckingham,176714,,,441,2025,43000,2022,http://www.dillwynva.org,
+va-drakes-branch-city,VA,Drakes Branch,municipality,Charlotte,136026,,,519,2025,3571000,2022,http://www.towndrakesbranch.com,drakesbranch.gov
+va-dublin-city,VA,Dublin,municipality,Pulaski,176754,,,2652,2025,6898000,2022,http://www.dublintown.org/,
+va-duffield-city,VA,Duffield,municipality,Scott,209703,,,68,2025,98000,2022,,
+va-dumfries-city,VA,Dumfries,municipality,Prince William,194174,,,6405,2025,8407000,2022,http://www.dumfriesva.gov,dumfriesva.gov
+va-dungannon-city,VA,Dungannon,municipality,Scott,191752,,,254,2025,,,http://www.townof.dungannon.com,
+va-eastville-city,VA,Eastville,municipality,Northampton,114549,,,286,2025,647000,2022,http://www.eastville.esva.net,
+va-edinburg-city,VA,Edinburg,municipality,Shenandoah,136048,,,1225,2025,96000,2022,http://www.townofedinburg.com,
+va-elkton-city,VA,Elkton,municipality,Rockingham,194175,,,3136,2025,14177000,2022,http://www.elktonva.gov,
+va-emporia-city,VA,Emporia,municipality,Emporia City,136059,,,5447,2025,13792000,2022,http://www.ci.emporia.va.us/,
+va-exmore-city,VA,Exmore,municipality,Northampton,205575,,,1396,2025,2089000,2022,http://www.exmore.org,
+va-fairfax-city,VA,Fairfax,municipality,Fairfax City,136055,,,26772,2025,159084000,2022,http://www.fairfaxva.gov/,fairfaxva.gov
+va-falls-church-city,VA,Falls Church,municipality,Falls Church City,176780,,,15159,2025,124976000,2022,http://www.fallschurchva.gov,fallschurchcityva.gov
+va-farmville-city,VA,Farmville,municipality,Prince Edward,176751,,,7593,2025,15697000,2022,http://www.farmvilleva.com,
+va-fincastle-city,VA,Fincastle,municipality,Botetourt,176712,,,825,2025,169000,2022,,
+va-floyd-city,VA,Floyd,municipality,Floyd,136029,,,458,2025,760000,2022,,floydcova.gov
+va-franklin-city,VA,Franklin,municipality,Franklin City,176781,,,8478,2025,72683000,2022,http://www.franklinva.com/,franklinva.gov
+va-fredericksburg-city,VA,Fredericksburg,municipality,Fredericksburg City,176782,,,30393,2025,202803000,2022,http://www.fredericksburgva.gov,fredericksburgva.gov
+va-fries-city,VA,Fries,municipality,Grayson,136032,,,444,2025,1067000,2022,http://www.friesva.com,
+va-front-royal-city,VA,Front Royal,municipality,Warren,176773,,,15722,2025,37337000,2022,http://www.frontroyalva.com/,
+va-galax-city,VA,Galax,municipality,Galax City,202749,,,6670,2025,43353000,2022,http://www.galaxva.com,galaxva.gov
+va-gate-city-city,VA,Gate City,municipality,Scott,176763,,,2000,2025,3686000,2022,http://www.townofgatecity.com,
+va-glade-spring-city,VA,Glade Spring,municipality,Washington,209709,,,1366,2025,737000,2022,,
+va-glasgow-city,VA,Glasgow,municipality,Rockbridge,176756,,,1049,2025,1359000,2022,http://www.glasgowvirginia.org,
+va-glen-lyn-city,VA,Glen Lyn,municipality,Giles,187861,,,92,2025,299000,2022,,
+va-gordonsville-city,VA,Gordonsville,municipality,Orange,136039,,,1587,2025,1130000,2022,http://www.townofgordonsville.org,gordonsvilleva.gov
+va-goshen-city,VA,Goshen,municipality,Rockbridge,176757,,,340,2025,177000,2022,http://www.goshenvirginia.com,
+va-gretna-city,VA,Gretna,municipality,Pittsylvania,136041,,,1280,2025,2261000,2022,http://www.townofgretna.org,
+va-grottoes-city,VA,Grottoes,municipality,Rockingham,136045,,,3099,2025,3680000,2022,http://www.ci.grottoes.va.us/,townofgrottoes.gov
+va-grundy-city,VA,Grundy,municipality,Buchanan,136025,,,815,2025,1362000,2022,,
+va-halifax-city,VA,Halifax,municipality,Halifax,209696,,,1092,2025,929000,2022,,halifaxcountyva.gov
+va-hallwood-city,VA,Hallwood,municipality,Accomack,176709,,,208,2025,73000,2022,,
+va-hamilton-city,VA,Hamilton,municipality,Loudoun,187862,,,608,2025,2146000,2022,http://www.town.hamilton.va.us,hamiltonva.gov
+va-hampton-city,VA,Hampton,municipality,Hampton City,136056,,,137315,2025,709432000,2022,http://www.hampton.gov/,hampton.gov
+va-harrisonburg-city,VA,Harrisonburg,municipality,Harrisonburg City,194637,,,50839,2025,332333000,2022,http://www.harrisonburgva.gov,harrisonburgva.gov
+va-haymarket-city,VA,Haymarket,municipality,Prince William,114550,,,1602,2025,3631000,2022,http://www.townofhaymarket.org,
+va-haysi-city,VA,Haysi,municipality,Dickenson,114542,,,472,2025,,,http://www.haysivirginia.gov,haysivirginia.gov
+va-herndon-city,VA,Herndon,municipality,Fairfax,183685,,,25506,2025,58530000,2022,http://www.herndonva.gov,herndon-va.gov
+va-hillsboro-city,VA,Hillsboro,municipality,Loudoun,136035,,,112,2025,1160000,2022,,hillsborova.gov
+va-hillsville-city,VA,Hillsville,municipality,Carroll,194172,,,2836,2025,4283000,2022,http://www.townofhillsville.com,
+va-honaker-city,VA,Honaker,municipality,Russell,136046,,,1191,2025,311000,2022,,
+va-hopewell-city,VA,Hopewell,municipality,Hopewell City,212135,,,23261,2025,145665000,2022,http://www.w.w.w.hopewellva.gov,hopewellva.gov
+va-hurt-city,VA,Hurt,municipality,Pittsylvania,176750,,,1234,2025,964000,2022,http://HURTVIRGINIA.COM,townofhurtva.gov
+va-independence-city,VA,Independence,municipality,Grayson,176729,,,1000,2025,2826000,2022,http://www.independenceva.com,
+va-iron-gate-city,VA,Iron Gate,municipality,Alleghany,176710,,,305,2025,336000,2022,,
+va-irvington-city,VA,Irvington,municipality,Lancaster,205572,,,470,2025,296000,2022,http://www.irvingtonva.org,
+va-ivor-city,VA,Ivor,municipality,Southampton,209706,,,314,2025,194000,2022,,
+va-jarratt-city,VA,Jarratt,municipality,Greensville,114544,,,646,2025,,,,
+va-jonesville-city,VA,Jonesville,municipality,Lee,205573,,,843,2025,315000,2022,http://www.townofjonesville.org,
+va-keller-city,VA,Keller,municipality,Accomack,176707,,,145,2025,34000,2022,,
+va-kenbridge-city,VA,Kenbridge,municipality,Lunenburg,202744,,,1103,2025,2708000,2022,,
+va-keysville-city,VA,Keysville,municipality,Charlotte,176717,,,791,2025,1027000,2022,,keysvilleva.gov
+va-kilmarnock-city,VA,Kilmarnock,municipality,Lancaster,194638,,,1457,2025,4816000,2022,http://www.kilmarnockva.com,
+va-la-crosse-city,VA,La Crosse,municipality,Mecklenburg,114548,,,605,2025,1617000,2022,http://www.townoflacrosse.org,
+va-lawrenceville-city,VA,Lawrenceville,municipality,Brunswick,176713,,,985,2025,5177000,2022,http://www.lawrencevilleweb.com,
+va-lebanon-city,VA,Lebanon,municipality,Russell,176761,,,3075,2025,10193000,2022,,
+va-leesburg-city,VA,Leesburg,municipality,Loudoun,209698,,,49917,2025,197181000,2022,http://www.leesburgva.gov/,
+va-lexington-city,VA,Lexington,municipality,Lexington City,176783,,,7769,2025,29161000,2022,http://www.ci.lexington.va.us/,
+va-louisa-city,VA,Louisa,municipality,Louisa,176739,,,2244,2025,4108000,2022,http://louisatown.org/,louisava.gov
+va-lovettsville-city,VA,Lovettsville,municipality,Loudoun,176737,,,2708,2025,3076000,2022,http://www.lovettsvilleva.gov,lovettsvilleva.gov
+va-luray-city,VA,Luray,municipality,Page,176748,,,4823,2025,11064000,2022,http://www.townofluray.com,
+va-lynchburg-city,VA,Lynchburg,municipality,Lynchburg City,205577,,,81347,2025,369100000,2022,http://www.lynchburgva.gov,
+va-madison-city,VA,Madison,municipality,Madison,209699,,,211,2025,11000,2022,,
+va-manassas-city,VA,Manassas,municipality,Manassas City,209713,,,44332,2025,360580000,2022,http://www.manassascity.org/,manassasva.gov
+va-manassas-park-city,VA,Manassas Park,municipality,Manassas Park City,202753,,,16560,2025,115653000,2022,http://www.cityofmanassaspark.us/,manassasparkva.gov
+va-marion-city,VA,Marion,municipality,Smyth,194639,,,5555,2025,10147000,2022,http://www.marionva.org,marionva.gov
+va-martinsville-city,VA,Martinsville,municipality,Martinsville City,194640,,,13849,2025,99244000,2022,http://www.martinsville.gov,martinsville-va.gov
+va-mckenney-city,VA,Mckenney,municipality,Dinwiddie,191749,,,469,2025,125000,2022,,
+va-melfa-city,VA,Melfa,municipality,Accomack,136020,,,405,2025,67000,2022,,
+va-middleburg-city,VA,Middleburg,municipality,Loudoun,114547,,,699,2025,10576000,2022,http://WWW.MIDDLEBURG.ORG,middleburgva.gov
+va-middletown-city,VA,Middletown,municipality,Frederick,176726,,,1471,2025,14862000,2022,,
+va-mineral-city,VA,Mineral,municipality,Louisa,205574,,,532,2025,1080000,2022,http://www.townofmineral.com/,
+va-monterey-city,VA,Monterey,municipality,Highland,136034,,,162,2025,312000,2022,,
+va-montross-city,VA,Montross,municipality,Westmoreland,136054,,,353,2025,120000,2022,,
+va-mount-crawford-city,VA,Mount Crawford,municipality,Rockingham,176759,,,476,2025,265000,2022,,
+va-mount-jackson-city,VA,Mount Jackson,municipality,Shenandoah,212784,,,2040,2025,3879000,2022,http://MOUNTJACKSON.COM,
+va-narrows-city,VA,Narrows,municipality,Giles,136031,,,2036,2025,1175000,2022,http://www.townofnarrows.org,
+va-nassawadox-city,VA,Nassawadox,municipality,Northampton,176745,,,512,2025,66000,2022,,
+va-new-castle-city,VA,New Castle,municipality,Craig,176719,,,120,2025,1645000,2022,,
+va-new-market-city,VA,New Market,municipality,Shenandoah,209704,,,2222,2025,4224000,2022,http://WWW.NEWMARKETVIRGINIA.COM,
+va-newport-news-city,VA,Newport News,municipality,Newport News City,176784,,,183230,2025,1168573000,2022,http://www.nngov.com/,newportnewsva.gov
+va-newsoms-city,VA,Newsoms,municipality,Southampton,176768,,,284,2025,,,,
+va-nickelsville-city,VA,Nickelsville,municipality,Scott,136047,,,369,2025,16000,2022,,
+va-norfolk-city,VA,Norfolk,municipality,Norfolk City,136057,,,231013,2025,1406526000,2022,http://www.norfolk.gov,
+va-norton-city,VA,Norton,municipality,Norton City,176785,,,3477,2025,17836000,2022,http://www.nortonva.org/,nortonva.gov
+va-occoquan-city,VA,Occoquan,municipality,Prince William,212902,,,1078,2025,1478000,2022,http://WWW.OCCOQUAN.ORG,
+va-onancock-city,VA,Onancock,municipality,Accomack,114539,,,1177,2025,2514000,2022,,
+va-onley-city,VA,Onley,municipality,Accomack,136021,,,541,2025,1226000,2022,http://www.townofonley.org,
+va-orange-city,VA,Orange,municipality,Orange,176747,,,5365,2025,8279000,2022,http://www.townoforangeva.org/,orangecounty-va.gov
+va-painter-city,VA,Painter,municipality,Accomack,176708,,,278,2025,85000,2022,,
+va-pamplin-city-city,VA,Pamplin City,municipality,Appomattox,202740,,,149,2025,167000,2022,,
+va-parksley-city,VA,Parksley,municipality,Accomack,209690,,,823,2025,818000,2022,http://www.parksley.org,
+va-pearisburg-city,VA,Pearisburg,municipality,Giles,176728,,,2873,2025,4298000,2022,http://www.pearisburg.org/,
+va-pembroke-city,VA,Pembroke,municipality,Giles,209694,,,1139,2025,23000,2022,,
+va-pennington-gap-city,VA,Pennington Gap,municipality,Lee,176735,,,1568,2025,4289000,2022,http://www.townofpennington.com/,townofpenningtonva.gov
+va-petersburg-city,VA,Petersburg,municipality,Petersburg City,176786,,,33734,2025,76547000,2022,http://www.petersburg-va.org/,petersburgva.gov
+va-phenix-city,VA,Phenix,municipality,Charlotte,114541,,,223,2025,47000,2022,,
+va-pocahontas-city,VA,Pocahontas,municipality,Tazewell,176772,,,259,2025,181000,2022,,
+va-poquoson-city,VA,Poquoson,municipality,Poquoson City,176791,,,13292,2025,51643000,2022,http://www.poquosonva.gov,poquoson-va.gov
+va-port-royal-city,VA,Port Royal,municipality,Caroline,140656,,,220,2025,152000,2022,,
+va-portsmouth-city,VA,Portsmouth,municipality,Portsmouth City,194641,,,96777,2025,512658000,2022,http://www.portsmouthva.gov,
+va-pound-city,VA,Pound,municipality,Wise,209710,,,836,2025,210000,2022,http://www.poundva.com,poundva.gov
+va-pulaski-city,VA,Pulaski,municipality,Pulaski,136042,,,8807,2025,24737000,2022,http://www.pulaskitown.org/,pulaskicountyva.gov
+va-purcellville-city,VA,Purcellville,municipality,Loudoun,136036,,,8890,2025,19211000,2022,http://www.purcellvilleva.gov,purcellvilleva.gov
+va-quantico-city,VA,Quantico,municipality,Prince William,176753,,,597,2025,1157000,2022,http://www.townofquantico.org,
+va-radford-city,VA,Radford,municipality,Radford City,136058,,,17243,2025,92727000,2022,http://www.radford.va.us/,radfordva.gov
+va-remington-city,VA,Remington,municipality,Fauquier,176723,,,649,2025,318000,2022,,remington-va.gov
+va-rich-creek-city,VA,Rich Creek,municipality,Giles,202742,,,738,2025,903000,2022,http://www.richcreek.org,
+va-richlands-city,VA,Richlands,municipality,Tazewell,136052,,,5051,2025,16128000,2022,http://www.town.richlands.va.us,richlands-va.gov
+va-richmond-city,VA,Richmond,municipality,Richmond City,194178,,,237257,2025,1823502000,2022,http://www.ci.richmond.va.us/,rva.gov
+va-ridgeway-city,VA,Ridgeway,municipality,Henry,114545,,,732,2025,26000,2022,,
+va-roanoke-city,VA,Roanoke,municipality,Roanoke City,176787,,,99111,2025,598740000,2022,http://www.voanokeva.gov,roanokeva.gov
+va-rocky-mount-city,VA,Rocky Mount,municipality,Franklin,136030,,,4973,2025,13847000,2022,http://WWW.ROCKYMOUNTVA.ORG,rockymountva.gov
+va-round-hill-city,VA,Round Hill,municipality,Loudoun,176738,,,702,2025,1815000,2022,http://www.roundhillva.org/,
+va-rural-retreat-city,VA,Rural Retreat,municipality,Wythe,191754,,,1521,2025,2676000,2022,http://WWW.TOWNOFRURALRETREAT.COM,
+va-salem-city,VA,Salem,municipality,Salem City,176790,,,25816,2025,182475000,2022,http://www.salemva.gov,salemva.gov
+va-saltville-city,VA,Saltville,municipality,Smyth,209705,,,1760,2025,2223000,2022,http://www.saltville.org,
+va-saxis-city,VA,Saxis,municipality,Accomack,114540,,,169,2025,98000,2022,,
+va-scottsburg-city,VA,Scottsburg,municipality,Halifax,176731,,,123,2025,371000,2022,,
+va-scottsville-city,VA,Scottsville,municipality,Albemarle,136023,,,549,2025,1167000,2022,http://WWW.SCOTTSVILLE.ORG,scottsvilleva.gov
+va-shenandoah-city,VA,Shenandoah,municipality,Page,202745,,,2480,2025,2919000,2022,http://www.townofshenandoah.com/,shenandoahcountyva.gov
+va-smithfield-city,VA,Smithfield,municipality,Isle of Wight,212198,,,9112,2025,12844000,2022,http://www.smithfieldva.gov/,smithfieldva.gov
+va-south-boston-city,VA,South Boston,municipality,Halifax,191750,,,7795,2025,11517000,2022,http://www.southboston.com,
+va-south-hill-city,VA,South Hill,municipality,Mecklenburg,176742,,,4889,2025,18946000,2022,http://www.southhillva.org/,southhillva.gov
+va-st-paul-city,VA,St Paul,municipality,Wise,209711,,,831,2025,7671000,2022,,
+va-stanardsville-city,VA,Stanardsville,municipality,Greene,176730,,,366,2025,4218000,2022,,
+va-stanley-city,VA,Stanley,municipality,Page,136040,,,1704,2025,3848000,2022,http://www.townofstanley.com/,
+va-staunton-city,VA,Staunton,municipality,Staunton City,191755,,,26801,2025,108644000,2022,http://www.staunton.va.us/,
+va-stephens-city-city,VA,Stephens City,municipality,Frederick,176727,,,2207,2025,14450000,2022,http://www.stephenscity.vi.virginia.gov/,stephenscity.gov
+va-stony-creek-city,VA,Stony Creek,municipality,Sussex,136051,,,201,2025,67000,2022,,
+va-strasburg-city,VA,Strasburg,municipality,Shenandoah,176764,,,7380,2025,9336000,2022,,
+va-stuart-city,VA,Stuart,municipality,Patrick,194173,,,1409,2025,2097000,2022,,
+va-suffolk-city,VA,Suffolk,municipality,Suffolk City,176788,,,104699,2025,580845000,2022,http://www.suffolkva.us,
+va-surry-city,VA,Surry,municipality,Surry,114555,,,210,2025,16000,2022,,
+va-tangier-city,VA,Tangier,municipality,Accomack,136022,,,442,2025,404000,2022,,
+va-tappahannock-city,VA,Tappahannock,municipality,Essex,212134,,,2193,2025,5478000,2022,http://www.tappahannock-va.gov,tappahannock-va.gov
+va-tazewell-city,VA,Tazewell,municipality,Tazewell,209708,,,4291,2025,9860000,2022,http://www.townoftazewell.org/,
+va-the-plains-city,VA,The Plains,municipality,Fauquier,176724,,,261,2025,109000,2022,,
+va-timberville-city,VA,Timberville,municipality,Rockingham,176760,,,3166,2025,2746000,2022,http://www.town.timberville.va.us,
+va-toms-brook-city,VA,Toms Brook,municipality,Shenandoah,136049,,,285,2025,101000,2022,,
+va-troutdale-city,VA,Troutdale,municipality,Grayson,209695,,,138,2025,50000,2022,,
+va-troutville-city,VA,Troutville,municipality,Botetourt,209693,,,468,2025,142000,2022,http://www.townoftroutville.com,townoftroutville-va.gov
+va-urbanna-city,VA,Urbanna,municipality,Middlesex,136038,,,508,2025,689000,2022,http://www.townofurbanna.com,urbannava.gov
+va-victoria-city,VA,Victoria,municipality,Lunenburg,176740,,,1744,2025,1355000,2022,http://www.victoriava.net,
+va-vienna-city,VA,Vienna,municipality,Fairfax,136028,,,16691,2025,54082000,2022,http://www.viennava.gov/,
+va-vinton-city,VA,Vinton,municipality,Roanoke,136043,,,7967,2025,18538000,2022,http://www.vintonva.gov,vintonva.gov
+va-virgilina-city,VA,Virgilina,municipality,Halifax,176732,,,122,2025,85000,2022,http://WWW.VIRGILINA.NET,
+va-virginia-beach-city,VA,Virginia Beach,municipality,Virginia Beach City,202751,,,453737,2025,2220268000,2022,http://www.virginia-beach.va.us/,virginiabeach.gov
+va-wachapreague-city,VA,Wachapreague,municipality,Accomack,209691,,,257,2025,243000,2022,http://www.wachapreague.org,
+va-wakefield-city,VA,Wakefield,municipality,Sussex,176770,,,746,2025,729000,2022,,
+va-warrenton-city,VA,Warrenton,municipality,Fauquier,194642,,,10213,2025,21288000,2022,http://www.townofwarrenton.com/,warrentonva.gov
+va-warsaw-city,VA,Warsaw,municipality,Richmond,202746,,,1692,2025,2165000,2022,,
+va-washington-city,VA,Washington,municipality,Rappahannock,176755,,,84,2025,657000,2022,http://www.washingtonva.gov,
+va-waverly-city,VA,Waverly,municipality,Sussex,209707,,,1936,2025,830000,2022,http://www.waverlyva.com,
+va-waynesboro-city,VA,Waynesboro,municipality,Waynesboro City,205578,,,23951,2025,105916000,2022,http://www.waynesboro.va.us/,
+va-weber-city-city,VA,Weber City,municipality,Scott,194176,,,1221,2025,358000,2022,,webercityva.gov
+va-west-point-city,VA,West Point,municipality,King William,202743,,,3595,2025,16539000,2022,http://www.westpoint.va.us,
+va-white-stone-city,VA,White Stone,municipality,Lancaster,176734,,,386,2025,282000,2022,,
+va-williamsburg-city,VA,Williamsburg,municipality,Williamsburg City,176789,,,15861,2025,54887000,2022,http://www.williamsburgva.gov,williamsburgva.gov
+va-winchester-city,VA,Winchester,municipality,Winchester City,212199,,,28272,2025,247946000,2022,http://www.winchesterva.gov,winchesterva.gov
+va-windsor-city,VA,Windsor,municipality,Isle of Wight,176733,,,2947,2025,148000,2022,http://www.windsorva.gov,
+va-wise-city,VA,Wise,municipality,Wise,114557,,,2853,2025,8414000,2022,http://www.townofwise.net,
+va-woodstock-city,VA,Woodstock,municipality,Shenandoah,187864,,,6002,2025,10138000,2022,http://www.townofwoodstockva.com/index.aspx,townofwoodstockva.gov
+va-wytheville-city,VA,Wytheville,municipality,Wythe,176776,,,8128,2025,21367000,2022,http://www.wytheville.org,
+va-accomack-county-public-schools,VA,Accomack County Public Schools,school district,Accomack County,189478,5100060,,,,79947000,2024,http://www.accomack.k12.va.us/,
+va-albemarle-county-public-schools,VA,Albemarle County Public Schools,school district,,122271,5100090,,,,320821000,2024,http://www.k12albemarle.org,
+va-alexandria-city-public-schools,VA,Alexandria City Public Schools,school district,,114558,5100120,,,,370951000,2024,http://www.acps.k12.va.us,
+va-alleghany-highlands-public-schools,VA,Alleghany Highlands Public Schools,school district,Alleghany County,160493,5100152,,,,47778000,2024,http://ahps.ss20.sharpschool.com/,
+va-amelia-county-public-schools,VA,Amelia County Public Schools,school district,Amelia County,114503,5100180,,,,25314000,2024,http://www.amelia.k12.va.us,
+va-amherst-county-public-schools,VA,Amherst County Public Schools,school district,Amherst County,187848,5100210,,,,68211000,2024,http://www.amherst.k12.va.us,
+va-appomattox-county-public-schools,VA,Appomattox County Public Schools,school district,Appomattox County,114504,5100240,,,,36099000,2024,http://www.acpsweb.net,
+va-arlington-county-public-schools,VA,Arlington County Public Schools,school district,Arlington County,207486,5100270,,,,811108000,2024,http://www.apsva.us,
+va-augusta-county-public-schools,VA,Augusta County Public Schools,school district,Augusta County,114505,5100300,,,,192801000,2024,http://www.augusta.k12.va.us,
+va-bath-county-public-schools,VA,Bath County Public Schools,school district,Bath County,114506,5100330,,,,12480000,2024,http://www.bath.k12.va.us,
+va-bedford-county-public-schools,VA,Bedford County Public Schools,school district,Bedford County,160494,5100360,,,,129997000,2024,http://www.bedford.k12.va.us,
+va-bland-county-public-schools,VA,Bland County Public Schools,school district,Bland County,122276,5100390,,,,12228000,2024,http://www.bland.k12.va.us,
+va-botetourt-county-public-schools,VA,Botetourt County Public Schools,school district,Botetourt County,114508,5100420,,,,71129000,2024,http://www.bcps.k12.va.us,
+va-bristol-city-public-schools,VA,Bristol City Public Schools,school district,,114560,5100450,,,,42657000,2024,http://www.bvps.org,
+va-brunswick-county-public-schools,VA,Brunswick County Public Schools,school district,Brunswick County,187849,5100480,,,,30417000,2024,http://www.brunswickcps.org,
+va-buchanan-county-public-schools,VA,Buchanan County Public Schools,school district,Buchanan County,160495,5100510,,,,49056000,2024,http://www.bcpsk12.com,
+va-buckingham-county-public-schools,VA,Buckingham County Public Schools,school district,Buckingham County,122277,5100540,,,,34002000,2024,http://www.bcpschools.org,
+va-buena-vista-city-public-schools,VA,Buena Vista City Public Schools,school district,,189490,5100560,,,,15437000,2024,http://www.bvcps.net,
+va-campbell-county-public-schools,VA,Campbell County Public Schools,school district,Campbell County,114510,5100600,,,,118369000,2024,http://www.ccpsva.org/,
+va-caroline-county-public-schools,VA,Caroline County Public Schools,school district,Caroline County,114511,5100660,,,,67804000,2024,http://www.ccps.us,
+va-carroll-county-public-schools,VA,Carroll County Public Schools,school district,Carroll County,160496,5100690,,,,71893000,2024,http://www.ccpsd.k12.va.us,
+va-charles-city-county-public-schools,VA,Charles City County Public Schools,school district,Charles City County,114512,5100720,,,,13844000,2024,http://www.ccps.net,
+va-charlotte-county-public-schools,VA,Charlotte County Public Schools,school district,Charlotte County,207487,5100750,,,,28398000,2024,http://www.ccpsk12.org,
+va-charlottesville-city-public-schools,VA,Charlottesville City Public Schools,school district,,114562,5100780,,,,117919000,2024,http://www.charlottesvilleschools.org/,
+va-chesapeake-city-public-schools,VA,Chesapeake City Public Schools,school district,,160508,5100810,,,,735818000,2024,http://www.cpschools.com,
+va-chesterfield-county-public-schools,VA,Chesterfield County Public Schools,school district,Chesterfield County,202734,5100840,,,,1071214000,2024,http://www.oneccps.org/,
+va-clarke-county-public-schools,VA,Clarke County Public Schools,school district,Clarke County,118983,5100870,,,,30953000,2024,http://www.clarke.k12.va.us,
+va-colonial-beach-public-schools,VA,Colonial Beach Public Schools,school district,Westmoreland County,160507,5100930,,,,11866000,2024,http://www.cbschools.net,
+va-colonial-heights-city-public-schools,VA,Colonial Heights City Public Schools,school district,,114564,5100960,,,,57809000,2024,http://www.colonialhts.net,
+va-craig-county-public-schools,VA,Craig County Public Schools,school district,Craig County,118984,5101020,,,,9676000,2024,http://www.craig.k12.va.us,
+va-culpeper-county-public-schools,VA,Culpeper County Public Schools,school district,Culpeper County,207488,5101050,,,,125736000,2024,http://www.culpeperschools.org,
+va-cumberland-county-public-schools,VA,Cumberland County Public Schools,school district,Cumberland County,118985,5101080,,,,24962000,2024,http://www.cucps.k12.va.us,
+va-danville-city-public-schools,VA,Danville City Public Schools,school district,,122311,5101110,,,,215795000,2024,http://www.danvillepublicschools.org/,
+va-dickenson-county-public-schools,VA,Dickenson County Public Schools,school district,Dickenson County,160497,5101140,,,,35584000,2024,http://www.dcps.k12.va.us,
+va-dinwiddie-county-public-schools,VA,Dinwiddie County Public Schools,school district,Dinwiddie County,202735,5101170,,,,71507000,2024,http://www.dinwiddie.k12.va.us,
+va-eastern-virginia-medical-school,VA,Eastern Virginia Medical School,school district,NORFOLK CITY,140687,,,,,,,http://www.evms.edu,
+va-essex-county-public-schools,VA,Essex County Public Schools,school district,Essex County,118986,5101200,,,,22401000,2024,http://www.essex.k12.va.us,
+va-fairfax-county-public-schools,VA,Fairfax County Public Schools,school district,Fairfax County,118987,5101260,,,,3976429000,2024,http://www.fcps.edu,
+va-falls-church-city-public-schools,VA,Falls Church City Public Schools,school district,,160509,5101290,,,,68039000,2024,http://www.fccps.org,
+va-fauquier-county-public-schools,VA,Fauquier County Public Schools,school district,Fauquier County,114516,5101320,,,,178656000,2024,http://www.fcps1.org/,
+va-floyd-county-public-schools,VA,Floyd County Public Schools,school district,Floyd County,207489,5101350,,,,26136000,2024,http://www.floyd.k12.va.us,
+va-fluvanna-county-public-schools,VA,Fluvanna County Public Schools,school district,Fluvanna County,188603,5101380,,,,57080000,2024,http://www.fluco.org,
+va-franklin-city-public-schools,VA,Franklin City Public Schools,school district,,211473,5101410,,,,24916000,2024,http://www.fcpsva.org,
+va-franklin-county-public-schools,VA,Franklin County Public Schools,school district,Franklin County,160498,5101440,,,,116035000,2024,http://www.frco.k12.va.us,
+va-frederick-county-public-schools,VA,Frederick County Public Schools,school district,,118988,5101470,,,,270365000,2024,http://www.frederickcountyschoolsva.net/,
+va-fredericksburg-city-public-schools,VA,Fredericksburg City Public Schools,school district,,114567,5101510,,,,102634000,2024,http://www.fxbgschools.us/,
+va-galax-city-public-schools,VA,Galax City Public Schools,school district,,160510,5101560,,,,23004000,2024,http://galaxschools.us,
+va-giles-county-public-schools,VA,Giles County Public Schools,school district,Giles County,122287,5101590,,,,46634000,2024,http://sbo.gilesk12.org,
+va-gloucester-county-public-schools,VA,Gloucester County Public Schools,school district,Gloucester County,207490,5101620,,,,115921000,2024,http://gets.gc.k12.va.us/,
+va-goochland-county-public-schools,VA,Goochland County Public Schools,school district,Goochland County,118989,5101650,,,,43230000,2024,http://www.goochlandschools.org,
+va-grayson-county-public-schools,VA,Grayson County Public Schools,school district,Grayson County,114517,5101690,,,,29185000,2024,http://www.grayson.k12.va.us,
+va-greene-county-public-schools,VA,Greene County Public Schools,school district,Greene County,118990,5101710,,,,46238000,2024,http://www.greenecountyschools.com,
+va-greensville-county-public-schools,VA,Greensville County Public Schools,school district,,207491,5101740,,,,54407000,2024,http://www.gcps1.com,
+va-halifax-county-public-schools,VA,Halifax County Public Schools,school district,Halifax County,160499,5101770,,,,78509000,2024,http://www.halifax.k12.va.us,
+va-hampton-city-public-schools,VA,Hampton City Public Schools,school district,,114568,5101800,,,,335988000,2024,http://www.hampton.k12.va.us,
+va-hanover-county-public-schools,VA,Hanover County Public Schools,school district,Hanover County,118991,5101830,,,,284505000,2024,http://hcps.us,
+va-harrisonburg-city-public-schools,VA,Harrisonburg City Public Schools,school district,,189492,5101860,,,,134512000,2024,http://www.harrisonburg.k12.va.us,
+va-henrico-county-public-schools,VA,Henrico County Public Schools,school district,Henrico County,118992,5101890,,,,870432000,2024,http://www.henricoschools.us,
+va-henry-county-public-schools,VA,Henry County Public Schools,school district,Henry County,114519,5101920,,,,114408000,2024,http://www.henry.k12.va.us,
+va-highland-county-public-schools,VA,Highland County Public Schools,school district,Highland County,118993,5101950,,,,5928000,2024,http://www.highland.k12.va.us/,
+va-hopewell-city-public-schools,VA,Hopewell City Public Schools,school district,,114570,5101980,,,,71545000,2024,http://www.hopewell.k12.va.us,
+va-isle-of-wight-county-public-schools,VA,Isle of Wight County Public Schools,school district,Isle of Wight County,160500,5102010,,,,85015000,2024,http://www.iwcs.k12.va.us,
+va-king-george-county-public-schools,VA,King George County Public Schools,school district,King George County,188604,5102100,,,,64570000,2024,http://www.kgcs.k12.va.us/,
+va-king-william-county-public-schools,VA,King William County Public Schools,school district,King William County,203823,5102120,,,,31431000,2024,http://www.kwcps.k12.va.us,
+va-king-and-queen-county-public-schools,VA,King and Queen County Public Schools,school district,King and Queen County,114520,5102070,,,,15514000,2024,http://www.kqps.net/,
+va-lancaster-county-public-schools,VA,Lancaster County Public Schools,school district,Lancaster County,160501,5102160,,,,24705000,2024,http://www.lcs.k12.va.us,
+va-lee-county-public-schools,VA,Lee County Public Schools,school district,Lee County,160502,5102190,,,,52042000,2024,http://www.lee.k12.va.us,
+va-lexington-city-public-schools,VA,Lexington City Public Schools,school district,,122317,5102220,,,,9218000,2024,http://www.lexedu.org,
+va-loudoun-county-public-schools,VA,Loudoun County Public Schools,school district,Loudoun County,118994,5102250,,,,1980061000,2024,http://www.lcps.org,
+va-louisa-county-public-schools,VA,Louisa County Public Schools,school district,Louisa County,114521,5102280,,,,88848000,2024,http://www.lcps.k12.va.us,
+va-lunenburg-county-public-schools,VA,Lunenburg County Public Schools,school district,Lunenburg County,203824,5102310,,,,26747000,2024,http://www.lunenburgcountyschools.org/,
+va-lynchburg-city-public-schools,VA,Lynchburg City Public Schools,school district,,122318,5102340,,,,142138000,2024,http://www.lcsedu.net,
+va-madison-county-public-schools,VA,Madison County Public Schools,school district,Madison County,122292,5102370,,,,26111000,2024,http://www2.madisonschools.k12.va.us,
+va-manassas-city-public-schools,VA,Manassas City Public Schools,school district,,187874,5102360,,,,145955000,2024,http://www.mcpsva.org,
+va-manassas-park-city-public-schools,VA,Manassas Park City Public Schools,school district,,119004,5102390,,,,58347000,2024,http://www.mpark.net,
+va-martinsville-city-public-schools,VA,Martinsville City Public Schools,school district,,213219,5102400,,,,36622000,2024,http://www.martinsville.k12.va.us,
+va-mathews-county-public-schools,VA,Mathews County Public Schools,school district,Mathews County,207492,5102430,,,,17823000,2024,http://www.mathews.k12.va.us,
+va-mecklenburg-county-public-schools,VA,Mecklenburg County Public Schools,school district,Mecklenburg County,203825,5102460,,,,76258000,2024,http://www.mcpsweb.org/,
+va-middlesex-county-public-schools,VA,Middlesex County Public Schools,school district,Middlesex County,114522,5102490,,,,24207000,2024,http://www.mcps.k12.va.us,
+va-montgomery-county-public-schools,VA,Montgomery County Public Schools,school district,Montgomery County,212857,5102520,,,,158004000,2024,http://www.mcps.org,
+va-nelson-county-public-schools,VA,Nelson County Public Schools,school district,Nelson County,212957,5102580,,,,34388000,2024,http://www.nelson.k12.va.us,
+va-new-kent-county-public-schools,VA,New Kent County Public Schools,school district,New Kent County,122293,5102610,,,,52273000,2024,http://www.newkentschools.org,
+va-newport-news-city-public-schools,VA,Newport News City Public Schools,school district,,122321,5102640,,,,520263000,2024,http://www.sbo.nn.k12.va.us/,
+va-norfolk-city-public-schools,VA,Norfolk City Public Schools,school district,,122324,5102670,,,,532762000,2024,http://www.nps.k12.va.us,
+va-northampton-county-public-schools,VA,Northampton County Public Schools,school district,Northampton County,203826,5102710,,,,28992000,2024,http://www.ncpsk12.com,
+va-northumberland-county-public-schools,VA,Northumberland County Public Schools,school district,Northumberland County,188605,5102730,,,,25837000,2024,http://www.nucps.net,
+va-norton-city-public-schools,VA,Norton City Public Schools,school district,,202750,5102760,,,,13492000,2024,http://www.nortoncityschools.org,
+va-nottoway-county-public-schools,VA,Nottoway County Public Schools,school district,Nottoway County,114525,5102790,,,,34786000,2024,http://www.nottowayschools.org/,
+va-orange-county-public-schools,VA,Orange County Public Schools,school district,Orange County,118995,5102820,,,,81442000,2024,http://www.ocss-va.org,
+va-page-county-public-schools,VA,Page County Public Schools,school district,Page County,207493,5102850,,,,50038000,2024,http://www.pagecounty.k12.va.us/,
+va-patrick-county-public-schools,VA,Patrick County Public Schools,school district,Patrick County,160503,5102880,,,,40401000,2024,http://www.patrick.k12.va.us,
+va-petersburg-city-public-schools,VA,Petersburg City Public Schools,school district,,160511,5102910,,,,81761000,2024,http://www.petersburg.k12.va.us,
+va-pittsylvania-county-public-schools,VA,Pittsylvania County Public Schools,school district,Pittsylvania County,203827,5102940,,,,133380000,2024,http://www.pcs.k12.va.us/,
+va-poquoson-city-public-schools,VA,Poquoson City Public Schools,school district,,122338,5102980,,,,32175000,2024,http://www.poquoson.k12.va.us/,
+va-portsmouth-city-public-schools,VA,Portsmouth City Public Schools,school district,,119001,5103000,,,,233301000,2024,http://pps.k12.va.us,
+va-powhatan-county-public-schools,VA,Powhatan County Public Schools,school district,Powhatan County,118996,5103030,,,,63658000,2024,http://www.powhatan.k12.va.us,
+va-prince-edward-county-public-schools,VA,Prince Edward County Public Schools,school district,Prince Edward County,122295,5103060,,,,33656000,2024,http://www.pecps.k12.va.us,
+va-prince-george-county-public-schools,VA,Prince George County Public Schools,school district,Prince George County,207494,5103090,,,,89164000,2024,http://www.pgs.k12.va.us,
+va-prince-william-county-public-schools,VA,Prince William County Public Schools,school district,Prince William County,203828,5103130,,,,1679404000,2024,http://www.pwcs.edu,
+va-pulaski-county-public-schools,VA,Pulaski County Public Schools,school district,Pulaski County,213312,5103150,,,,70818000,2024,http://www.pcva.us,
+va-radford-city-public-schools,VA,Radford City Public Schools,school district,,212785,5103180,,,,38272000,2024,http://www.rcps.org,
+va-rappahannock-county-public-schools,VA,Rappahannock County Public Schools,school district,Rappahannock County,118997,5103210,,,,16220000,2024,http://www.rappahannockschools.us,
+va-richmond-city-public-schools,VA,Richmond City Public Schools,school district,,119002,5103240,,,,546524000,2024,http://www.rvaschools.net,
+va-richmond-county-public-schools,VA,Richmond County Public Schools,school district,Richmond County,207495,5103270,,,,24729000,2024,http://www.richmond-county.k12.va.us,
+va-roanoke-city-public-schools,VA,Roanoke City Public Schools,school district,,122333,5103300,,,,292791000,2024,http://www.rcps.info,
+va-roanoke-county-public-schools,VA,Roanoke County Public Schools,school district,Roanoke County,114528,5103330,,,,218019000,2024,http://www.rcps.us,
+va-rockbridge-county-public-schools,VA,Rockbridge County Public Schools,school district,Rockbridge County,203829,5103370,,,,57863000,2024,http://www.rockbridge.k12.va.us,
+va-rockingham-county-public-schools,VA,Rockingham County Public Schools,school district,,160504,5103390,,,,200496000,2024,http://www.rcps.net,
+va-russell-county-public-schools,VA,Russell County Public Schools,school district,Russell County,188606,5103420,,,,54986000,2024,http://www.russell.k12.va.us,
+va-salem-city-public-schools,VA,Salem City Public Schools,school district,,160513,5103460,,,,62816000,2024,http://www.salem.k12.va.us,
+va-scott-county-public-schools,VA,Scott County Public Schools,school district,Scott County,207496,5103480,,,,70603000,2024,http://www.scottschools.com,
+va-shenandoah-county-public-schools,VA,Shenandoah County Public Schools,school district,Shenandoah County,122298,5103510,,,,92173000,2024,http://www.shenandoah.k12.va.us,
+va-smyth-county-public-schools,VA,Smyth County Public Schools,school district,Smyth County,118998,5103520,,,,67487000,2024,http://www.scsb.org,
+va-southampton-county-public-schools,VA,Southampton County Public Schools,school district,Southampton County,118999,5103600,,,,41897000,2024,http://www.southampton.k12.va.us,
+va-spotsylvania-county-public-schools,VA,Spotsylvania County Public Schools,school district,Spotsylvania County,114531,5103640,,,,396988000,2024,http://www.spotsylvania.k12.va.us,
+va-stafford-county-public-schools,VA,Stafford County Public Schools,school district,Stafford County,122299,5103660,,,,495605000,2024,http://www.staffordschools.net,
+va-staunton-city-public-schools,VA,Staunton City Public Schools,school district,,188607,5103690,,,,54821000,2024,http://www.staunton.k12.va.us,
+va-suffolk-city-public-schools,VA,Suffolk City Public Schools,school district,,193048,5103710,,,,257212000,2024,http://www.spsk12.net,
+va-surry-county-public-schools,VA,Surry County Public Schools,school district,Surry County,119000,5103750,,,,19675000,2024,http://www.surryschools.net,
+va-sussex-county-public-schools,VA,Sussex County Public Schools,school district,Sussex County,160505,5103780,,,,26271000,2024,http://www.sussex.k12.va.us,
+va-tazewell-county-public-schools,VA,Tazewell County Public Schools,school district,Tazewell County,160506,5103810,,,,86843000,2024,http://www.tcpsva.org,
+va-virginia-beach-city-public-schools,VA,Virginia Beach City Public Schools,school district,,160512,5103840,,,,1138886000,2024,http://www.vbschools.com,
+va-warren-county-public-schools,VA,Warren County Public Schools,school district,Warren County,114534,5103870,,,,83912000,2024,http://www.wcps.k12.va.us,
+va-washington-county-public-schools,VA,Washington County Public Schools,school district,Washington County,114536,5103900,,,,108707000,2024,http://www.wcs.k12.va.us,
+va-waynesboro-city-public-schools,VA,Waynesboro City Public Schools,school district,,212858,5103930,,,,60089000,2024,http://www.waynesboro.k12.va.us,
+va-west-point-public-schools,VA,West Point Public Schools,school district,King William County,114546,5103950,,,,13787000,2024,http://www.wpschools.net/,
+va-westmoreland-county-public-schools,VA,Westmoreland County Public Schools,school district,Westmoreland County,207497,5103980,,,,38449000,2024,http://wmlcps.org,
+va-williamsburg-james-city-county-public-schools,VA,Williamsburg-James City County Public Schools,school district,,213851,5104020,,,,194480000,2024,http://wjccschools.org/,
+va-winchester-city-public-schools,VA,Winchester City Public Schools,school district,,114578,5104050,,,,95801000,2024,http://www.wps.k12.va.us,
+va-wise-county-public-schools,VA,Wise County Public Schools,school district,Wise County,187859,5104080,,,,87858000,2024,http://www.wisek12.org,
+va-wythe-county-public-schools,VA,Wythe County Public Schools,school district,Wythe County,202739,5104110,,,,73889000,2024,http://www.wythe.k12.va.us/,
+va-york-county-public-schools,VA,York County Public Schools,school district,York County,207498,5104150,,,,209416000,2024,http://yorkcountyschools.org,
+va-accomack-northampton-planning-district-commission,VA,Accomack-Northampton Planning District Commission (PDC 22),regional council,,,,,,,,,https://www.a-npdc.org,
+va-central-shenandoah-planning-district-commission,VA,Central Shenandoah Planning District Commission (PDC 6),regional council,,,,,,,,,http://www.cspdc.org,
+va-central-virginia-planning-district-commission,VA,Central Virginia Planning District Commission (PDC 11),regional council,,,,,,,,,https://www.cvpdc.org,
+va-commonwealth-regional-council,VA,Commonwealth Regional Council (PDC 14),regional council,,,,,,,,,https://www.virginiasheartland.org,
+va-crater-planning-district-commission,VA,Crater Planning District Commission (PDC 19),regional council,,,,,,,,,https://www.craterpdc.org,
+va-cumberland-plateau-planning-district-commission,VA,Cumberland Plateau Planning District Commission (PDC 2),regional council,,,,,,,,,https://www.cppdc.com,
+va-fredericksburg-area-metropolitan-planning-organization,VA,Fredericksburg Area Metropolitan Planning Organization,regional council,,,,,,,,,https://www.fampo.gwregion.org,
+va-george-washington-regional-commission,VA,George Washington Regional Commission (PDC 16),regional council,,,,,,,,,https://www.gwregion.org,
+va-hampton-roads-planning-district-commission,VA,Hampton Roads Planning District Commission (PDC 23),regional council,,,,,,,,,https://www.hrpdcva.gov,
+va-hampton-roads-transportation-planning-organization,VA,Hampton Roads Transportation Planning Organization,regional council,,,,,,,,,https://www.hrtpo.org,
+va-lenowisco-planning-district-commission,VA,LENOWISCO Planning District Commission (PDC 1),regional council,,,,,,,,,https://www.lenowisco.org,
+mdva-metropolitan-washington-council-of-governments,VA,Metropolitan Washington Council of Governments (incl. TPB MPO),regional council,,,,,,,,,https://www.mwcog.org,
+va-middle-peninsula-planning-district-commission,VA,Middle Peninsula Planning District Commission (PDC 18),regional council,,,,,,,,,https://www.mppdc.com,
+va-mount-rogers-regional-commission,VA,Mount Rogers Regional Commission (PDC 3),regional council,,,,,,,,,https://www.mrpdc.org,
+va-new-river-valley-regional-commission,VA,New River Valley Regional Commission (PDC 4),regional council,,,,,,,,,https://nrvrc.org,
+va-northern-neck-planning-district-commission,VA,Northern Neck Planning District Commission (PDC 17),regional council,,,,,,,,,https://www.nnpdc.org,
+va-northern-shenandoah-valley-regional-commission,VA,Northern Shenandoah Valley Regional Commission (PDC 7),regional council,,,,,,,,,https://www.nsvregion.org,
+va-northern-virginia-regional-commission,VA,Northern Virginia Regional Commission (PDC 8),regional council,,,,,,,,,https://www.novaregion.org,
+va-planrva-richmond-regional-pdc,VA,PlanRVA - Richmond Regional PDC (PDC 15),regional council,,,,,,,,,https://planrva.org,
+va-rappahannock-rapidan-regional-commission,VA,Rappahannock-Rapidan Regional Commission (PDC 9),regional council,,,,,,,,,https://www.rrregion.org,
+va-roanoke-valley-alleghany-regional-commission,VA,Roanoke Valley-Alleghany Regional Commission (PDC 5),regional council,,,,,,,,,https://rvarc.org,
+va-southside-planning-district-commission,VA,Southside Planning District Commission (PDC 13),regional council,,,,,,,,,https://www.southsidepdc.org,
+va-thomas-jefferson-planning-district-commission,VA,Thomas Jefferson Planning District Commission (PDC 10),regional council,,,,,,,,,https://tjpdc.org,
+va-west-piedmont-planning-district-commission,VA,West Piedmont Planning District Commission (PDC 12),regional council,,,,,,,,,https://www.wppdc.org,
+va-accomack-northampton-transportation-district-commission,VA,Accomack-Northampton Transportation District Commission (STAR Transit),transit authority,,,,,,,,,https://mystartransit.org,
+va-central-virginia-transportation-authority,VA,Central Virginia Transportation Authority (CVTA),transit authority,,,,,,,,,https://cvtava.org,
+va-dash,VA,DASH (Alexandria Transit Company),transit authority,,,,,,,,,https://www.dashbus.com,
+va-grtc-transit-system,VA,GRTC Transit System (Greater Richmond Transit Company),transit authority,,,,,,,,,https://ridegrtc.com,
+va-greater-lynchburg-transit-company,VA,Greater Lynchburg Transit Company (GLTC),transit authority,,,,,,,,,https://www.gltconline.com,
+va-hampton-roads-transit,VA,Hampton Roads Transit (Transportation District Commission of Hampton Roads),transit authority,,,,,,,,,https://gohrt.com,
+va-hampton-roads-transportation-accountability-commission,VA,Hampton Roads Transportation Accountability Commission (HRTAC),transit authority,,,,,,,,,https://www.hrtac.org,
+va-northern-virginia-transportation-authority,VA,Northern Virginia Transportation Authority (NVTA),transit authority,,,,,,,,,https://thenovaauthority.org,
+va-northern-virginia-transportation-commission,VA,Northern Virginia Transportation Commission (NVTC),transit authority,,,,,,,,,https://novatransit.org,
+va-potomac-and-rappahannock-transportation-commission,VA,Potomac and Rappahannock Transportation Commission (OmniRide),transit authority,,,,,,,,,https://omniride.com,
+va-richmond-metropolitan-transportation-authority,VA,Richmond Metropolitan Transportation Authority (RMTA),transit authority,,,,,,,,,https://rmtaonline.org,
+va-valley-metro,VA,Valley Metro (Greater Roanoke Transit Company),transit authority,,,,,,,,,https://valleymetro.com,
+va-virginia-railway-express,VA,Virginia Railway Express (VRE),transit authority,,,,,,,,,https://www.vre.org,
+mdva-washington-metropolitan-area-transit-authority,VA,Washington Metropolitan Area Transit Authority (WMATA),transit authority,,,,,,,,,https://www.wmata.com,
+va-williamsburg-area-transit-authority,VA,Williamsburg Area Transit Authority (WATA),transit authority,,,,,,,,,https://gowata.org,
+mdva-metropolitan-washington-airports-authority,VA,Metropolitan Washington Airports Authority,other authority,,,,,,,,,https://www.mwaa.com,
+mdva-washington-metropolitan-area-transit-commission,VA,Washington Metropolitan Area Transit Commission (WMATC),other authority,,,,,,,,,https://www.wmatc.gov,

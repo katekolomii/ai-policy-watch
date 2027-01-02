@@ -1,5 +1,7 @@
 """
-Claude classification step for the Maryland and Virginia AI policy tracker.
+Claude check for every new record: is it in scope (AI, data, digital service
+delivery), how much does it matter (the five levels in topics.py), and which
+topics apply.
 
 Patterns adapted from Tal Roded's NYC pipeline (TalR24/nycur-data-website):
   * structured output with a JSON schema, so every answer has the same fields
@@ -9,8 +11,10 @@ Patterns adapted from Tal Roded's NYC pipeline (TalR24/nycur-data-website):
     has to appear in the source text or the item is sent to review
   * a canary call before a paid run, so a bad schema or key costs one request
 
-The keyword filter in pg_tracker.py stays as a cheap, high-recall net. This
-step decides which of those candidates are really about AI and assigns topics.
+The keyword net in topics.py stays as a cheap, high-recall first pass. This
+step decides which of those candidates are really in scope, sets the level,
+and assigns topics. Records it calls off topic are dropped unless they need
+review.
 
 Run:
     pip install anthropic
@@ -28,54 +32,55 @@ import time
 import anthropic
 
 import store
+import topics
 
 MODEL = "claude-haiku-5-5"   # cheap and fast; switch to claude-sonnet-5-5 if the gold set says so
 TEXT_CAP = 12000
 
-TOPICS = [
-    "Children and youth safety",
-    "Government use of AI",
-    "Policing and surveillance",
-    "Health and human services",
-    "Workforce and economic development",
-    "Education",
-    "Data privacy and security",
-    "Energy, land use and data centers",
-    "Elections and information integrity",
-    "Other",
-]
+TOPIC_LIST = list(topics.TOPICS) + ["Other"]
 
 SCHEMA = {
     "type": "object",
     "additionalProperties": False,
-    "required": ["about_ai", "relevance", "topics", "one_line", "quote", "engagement"],
+    "required": ["in_scope", "involves_ai", "level", "topics", "one_line", "quote", "engagement"],
     "properties": {
-        "about_ai": {"type": "boolean"},
-        "relevance": {"type": "string", "enum": ["central", "partial", "incidental", "none"]},
-        "topics": {"type": "array", "items": {"type": "string", "enum": TOPICS}},
+        "in_scope": {"type": "boolean"},
+        "involves_ai": {"type": "boolean"},
+        "level": {"type": "integer", "enum": [1, 2, 3, 4, 5]},
+        "topics": {"type": "array", "items": {"type": "string", "enum": TOPIC_LIST}},
         "one_line": {"type": "string"},
         "quote": {"type": "string"},
         "engagement": {"type": "string", "enum": ["public_hearing", "comment_period", "briefing", "none"]},
     },
 }
 
-FIXED = """You review state and local government records from Maryland and Virginia for a team that tracks
-artificial intelligence policy and looks for chances to advise officials.
+FIXED = """You review state and local government records (bills, agenda items, meeting transcripts, solicitations)
+for a university team that gives governments just-in-time help with artificial intelligence, data, and digital
+service delivery, and that studies how governments handle those subjects.
 
-Decide whether the record is about artificial intelligence or automated decision systems. Count: AI, machine
-learning, algorithms that make or support decisions about people, facial recognition and other biometric
-identification, automated surveillance analytics, generative AI and chatbots, deepfakes, and data centers built
-for AI. Do not count ordinary IT purchases, websites, broadband, plain CCTV or speed cameras with no analytics,
-or general cybersecurity, unless the text ties them to AI or automated decisions.
+In scope: artificial intelligence and automated decision systems (including facial recognition, biometric and
+automated surveillance analytics, generative AI, chatbots, deepfakes); data governance, data sharing, open data
+and privacy; digital service delivery (online services, websites, 311 and CRM systems, permitting and benefits
+systems, service design); buying technology (software, ERP, SaaS, IT contracts); cybersecurity; digital
+accessibility; broadband and digital equity; and data centers, including their energy and land use. Out of scope:
+routine equipment purchases with no technology decision in them, plain CCTV or speed cameras with no analytics,
+and procedural items that only name a technology office.
 
 Fields:
-- about_ai: true only if the record itself is about the subjects above.
-- relevance: "central" if AI is the main subject, "partial" if it is one of several subjects, "incidental" if it
-  is mentioned in passing, "none" otherwise.
-- topics: every topic that applies, from the allowed list. Use "Other" only if none fit.
+- in_scope: true if the record itself deals with an in-scope subject.
+- involves_ai: true if artificial intelligence or automated decisions are part of it.
+- level: how much the record matters for our subjects.
+    5 = Decision point: the body is set to vote on, adopt, fund, buy or create something in scope (a bill,
+        ordinance, policy, contract, budget line, task force).
+    4 = Focused discussion: an agenda item, briefing, presentation or debate mainly about an in-scope subject.
+    3 = Part of a broader item: discussed for a while inside a wider item.
+    2 = Passing mention: named in passing.
+    1 = Off topic: the keywords matched but the record is not about our subjects.
+- topics: every topic that applies, from the allowed list. The first ten are technology topics; the rest are
+  policy areas where they show up. Use "Other" only if none fit.
 - one_line: one plain sentence, under 30 words, saying what the record does. No dashes.
-- quote: the shortest verbatim passage (5 to 40 words) from the record that shows the AI connection. Copy it
-  exactly. Empty string if about_ai is false.
+- quote: the shortest verbatim passage (5 to 40 words) from the record that shows the in-scope connection. Copy
+  it exactly. Empty string if in_scope is false.
 - engagement: "public_hearing" if the record schedules or is a public hearing, "comment_period" if it invites
   written comment, "briefing" if it is a briefing or work session open to the public, otherwise "none".
 
@@ -118,14 +123,15 @@ def norm(t):
 def finish(item, msg):
     text = next((b.text for b in msg.content if b.type == "text"), "")
     out = json.loads(text)
+    out["about_ai"] = out["in_scope"]           # older dashboards read this name
     review = []
-    if out["about_ai"] and norm(out["quote"]) not in norm(record_text(item)):
+    if out["in_scope"] and norm(out["quote"]) not in norm(record_text(item)):
         review.append("quote not found in source text")
-    if out["relevance"] in ("partial", "incidental"):
-        review.append("partial or incidental relevance")
+    if out["in_scope"] and out["level"] == 2 and item.get("upcoming"):
+        review.append("upcoming meeting with only a passing mention")
     item["ai"] = out
     item["needs_review"] = review
-    if out["about_ai"] and out["topics"]:
+    if out["in_scope"] and out["topics"]:
         item["topics"] = [t for t in out["topics"] if t != "Other"] or item.get("topics", [])
     if out["one_line"]:
         item["one_line"] = out["one_line"]
@@ -169,15 +175,14 @@ def canary(client):
                          "artificial intelligence in county services and workforce development."}
     item, msg = classify(client, sample)
     print(json.dumps(item.get("ai"), indent=2))
-    ok = bool(item.get("ai", {}).get("about_ai"))
+    ok = bool(item.get("ai", {}).get("in_scope")) and item["ai"].get("level", 0) >= 4
     print("canary ok" if ok else "CANARY FAILED")
     return 0 if ok else 1
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--in", dest="inp", default="tracker.json")
-    ap.add_argument("--out", default=None)
+    ap.add_argument("--out", default=store.OUT, help="where to export the dashboard file")
     ap.add_argument("--canary", action="store_true")
     ap.add_argument("--all", action="store_true", help="reclassify items that already have a result")
     args = ap.parse_args()
@@ -187,8 +192,7 @@ def main():
     if args.canary:
         return canary(client)
 
-    with open(args.inp) as f:
-        data = json.load(f)
+    data = store.load(args.out)
 
     items = data["items"]
     kept, dropped, calls, cache_reads, done = [], 0, 0, 0, 0
@@ -197,8 +201,7 @@ def main():
     def save(upto):
         """Write what is checked so far; records not reached yet stay as they were."""
         data["items"] = kept + items[upto:]
-        with open(args.out or args.inp, "w") as f:
-            json.dump(data, f, indent=2)
+        store.save(data, args.out)
 
     stopped = False
     for n, item in enumerate(items):
@@ -219,17 +222,17 @@ def main():
             calls += 1
             cache_reads += getattr(msg.usage, "cache_read_input_tokens", 0) or 0
         ai = item.get("ai")
-        if ai and not ai["about_ai"] and not item.get("needs_review"):
+        if ai and not ai["in_scope"] and not item.get("needs_review"):
             dropped += 1
         else:
             kept.append(item)
         if done % 25 == 0:
             save(n + 1)
-            print("  %d of %d checked, %d dropped as not AI" % (done, todo, dropped), file=sys.stderr)
+            print("  %d of %d checked, %d dropped as off topic" % (done, todo, dropped), file=sys.stderr)
 
     if not stopped:
         save(len(items))
-    print("%d calls, %d cache-read tokens, %d dropped as not AI, %d kept, %d need review"
+    print("%d calls, %d cache-read tokens, %d dropped as off topic, %d kept, %d need review"
           % (calls, cache_reads, dropped, len(data["items"]), sum(1 for i in data["items"] if i.get("needs_review"))),
           file=sys.stderr)
     if calls > 1 and cache_reads == 0:
